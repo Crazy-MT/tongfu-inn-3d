@@ -6,11 +6,12 @@
 #tourLinks{position:absolute;z-index:2;top:max(14px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));display:flex;gap:8px}
 #tourLinks a,#comfort{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 13px;border-radius:22px;border:1px solid #dfc99b88;background:#231e19ed;color:var(--paper)}
 #comfort.off + a{display:none}
+#doorAction{min-height:44px;padding:0 12px;border-radius:6px;border:1px solid #dfc99b88;background:#231e19ed;white-space:nowrap}
 #comfort::before{content:"";width:22px;height:12px;border-radius:8px;border:1px solid #b8aa93;background:radial-gradient(circle at 6px center,#e6ddcd 4px,transparent 5px)}
 #comfort[aria-pressed="true"]::before{background:radial-gradient(circle at 16px center,#30251a 4px,transparent 5px),#e6c78c}
 #comfortFrame{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse closest-side,transparent 53%,rgba(25,21,18,.12) 85%,rgba(25,21,18,.48) 140%)}
 #comfortFrame::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:#fff5dd;border:1px solid #443a30}
-</style><script id="yard-layout" type="application/json">{"version":3,"positions":{"west":[-8,-15.54],"east":[8,-15.52],"rear":[0,-22.98],"kitchen":[-1.55,-11.2],"hall":[0,-7.99],"kReturn":[-2.545,-14.4],"men":[-1.55,-18.68],"partition":[-5.77,-14.4],"shed":[5.13,-10.15],"bench":[5.85,-10.95],"mill":[4.65,-12.5],"well":[3.40,-16.10],"rearTable":[1.28,-22.31],"laundry":[-0.155,-21.87]}}</script></head><body><canvas id="view" tabindex="0" aria-label="同福客栈三维漫游"></canvas><div id="shade"></div><div id="comfortFrame" aria-hidden="true" hidden></div><div id="tourLinks"><button type="button" id="comfort" aria-pressed="true" title="固定视点、柔和边缘、慢速行走和转向">舒适模式</button><a href="https://github.com/Crazy-MT/tongfu-inn-3d" target="_blank" rel="noopener noreferrer" title="查看同福客栈 GitHub 仓库">@Crazy-MT</a></div><div id="dock"><button id="place" aria-expanded="false" aria-controls="menu" title="切换观景位置"><span><small>同福客栈</small><span id="location">客栈门前</span></span><span class="caret">▴</span></button><span id="hint"></span><nav id="menu" aria-label="切换观景位置" hidden></nav></div><button id="help" aria-label="查看漫游说明" aria-expanded="false">?</button><aside id="helpText" hidden><p>拖动画面环顾四周。使用 WASD 或方向键行走，关闭舒适模式后，按住 Shift 可快走。触屏使用左侧摇杆移动。</p><p>右上角可切换舒适模式。开启后，画面中央有固定参照点，边缘柔和变暗，行走和转头都会放慢。想少走动，可直接点左下角地名切换位置。</p><p>面对正门左转，走到正前方的告示墙再右转进巷。进入正门后下两级石阶到大堂；右侧的侧门直通后院。堂内面对关公供位，左侧花帘通厨房，右侧蓝帘通后院。</p><p>上楼后，正对楼梯的是掌柜卧室。右转沿回廊走，从临院的门出去，沿木廊转弯即可进入二楼客房。</p><p>从大堂入院，粮棚右侧有一道院墙。穿过侧门，沿墙外的小巷走，小郭和小贝的房门开在右手边。站在房门口往院里看，正对大嘴和秀才的房门。左下角可选「从小院看右巷」或「小郭房门看秀才房」，按 H 可隐藏界面。</p><a href="https://tv.cctv.com/2014/07/27/VIDE1406399770522952.shtml" target="_blank" rel="noopener">央视网 ·《武林外传》第一集 ↗</a></aside><div id="joy" aria-label="移动摇杆"><div id="thumb"></div></div><div id="loading" role="status">正在打开同福客栈…</div>
+</style><script id="yard-layout" type="application/json">{"version":3,"positions":{"west":[-8,-15.54],"east":[8,-15.52],"rear":[0,-22.98],"kitchen":[-1.55,-11.2],"hall":[0,-7.99],"kReturn":[-2.545,-14.4],"men":[-1.55,-18.68],"partition":[-5.77,-14.4],"shed":[5.13,-10.15],"bench":[5.85,-10.95],"mill":[4.65,-12.5],"well":[0.65,-13.50],"rearTable":[1.28,-22.31],"laundry":[-0.155,-21.87]}}</script></head><body><canvas id="view" tabindex="0" aria-label="同福客栈三维漫游"></canvas><div id="shade"></div><div id="comfortFrame" aria-hidden="true" hidden></div><div id="tourLinks"><button type="button" id="comfort" aria-pressed="true" title="固定视点、柔和边缘、慢速行走和转向">舒适模式</button><a href="https://github.com/Crazy-MT/tongfu-inn-3d" target="_blank" rel="noopener noreferrer" title="查看同福客栈 GitHub 仓库">@Crazy-MT</a></div><div id="dock"><button id="place" aria-expanded="false" aria-controls="menu" title="切换观景位置"><span><small>同福客栈</small><span id="location">客栈门前</span></span><span class="caret">▴</span></button><button type="button" id="doorAction" hidden></button><span id="hint" aria-live="polite"></span><nav id="menu" aria-label="切换观景位置" hidden></nav></div><button id="help" aria-label="查看漫游说明" aria-expanded="false">?</button><aside id="helpText" hidden><p>拖动画面环顾四周。使用 WASD 或方向键行走，关闭舒适模式后，按住 Shift 可快走。触屏使用左侧摇杆移动。靠近门后，按 E 或点击「开门」「关门」。</p><p>右上角可切换舒适模式。开启后，画面中央有固定参照点，边缘柔和变暗，行走和转头都会放慢。想少走动，可直接点左下角地名切换位置。</p><p>面对正门左转，走到正前方的告示墙再右转进巷。进入正门后下两级石阶到大堂；右侧的侧门直通后院。堂内面对关公供位，左侧花帘通厨房，右侧蓝帘通后院。</p><p>上楼后，正对楼梯的是掌柜卧室。右转沿回廊走，从临院的门出去，沿木廊转弯即可进入二楼客房。</p><p>从大堂入院后，沿粮棚旁的小巷可到小郭和小贝的房门。左下角可选「从小院看右巷」或「小郭房门口」，按 H 可隐藏界面。</p><a href="https://tv.cctv.com/2014/07/27/VIDE1406399770522952.shtml" target="_blank" rel="noopener">央视网 ·《武林外传》第一集 ↗</a></aside><div id="joy" aria-label="移动摇杆"><div id="thumb"></div></div><div id="loading" role="status">正在打开同福客栈…</div>
 
 <script>
 console.warn('Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation'),
@@ -58,6 +59,36 @@ const beamUp=new T.Vector3(0,1,0);
 function beam(x1,y1,z1,x2,y2,z2,w,d,m){const v=new T.Vector3(x2-x1,y2-y1,z2-z1),mesh=box((x1+x2)/2,(y1+y2)/2,(z1+z2)/2,w,v.length(),d,m);mesh.quaternion.setFromUnitVectors(beamUp,v.normalize());return mesh}
 function collider(x,y,z,w,h,d){walls.push({x,y,z,w,h,d})}
 function solid(x,y,z,w,h,d,m){collider(x,y,z,w,h,d);return box(x,y,z,w,h,d,m)}
+const doors=[];
+function swingDoor(x,y,z,width,height,{name='木门',angle=0,direction=1,open=true,single=false,depth=.09,build=plankLeaf}={}){
+ const root=new T.Group();
+ root.position.set(x,y,z);root.rotation.y=angle;scene.add(root);
+ const door={root,name,width,open,leaves:[]};
+ const leafWidth=width/(single?1:2);
+ for(const side of single?[-1]:[-1,1]){
+   const pivot=new T.Group(),first=scene.children.length;
+   const center=-side*leafWidth/2;
+   build(center,leafWidth-.018,height,depth);
+   for(const mesh of scene.children.slice(first)){
+     mesh.userData.swingDoor=true;pivot.add(mesh);
+   }
+   pivot.position.x=side*width/2;root.add(pivot);
+   door.leaves.push({pivot,angle:side*direction*Math.PI/2,center,width:leafWidth-.018,height,depth,wall:{}});
+ }
+ doors.push(door);
+}
+function plankLeaf(x,w,h,d){
+ box(x,h/2,0,w,h,d,'timber');
+ for(let i=1;i<5;i++)box(x+w*(i/5-.5),h/2,0,.012,h,d+.008,'darkwood');
+ for(const y of [.24,.74])box(x,h*y,0,w,.085,d+.04,'darkwood');
+}
+function latticeLeaf(x,w,h,d){
+ box(x,h*.21,0,w,h*.42,d,'timber');
+ box(x,h*.70,0,w-.09,h*.55,.035,'paper');
+ for(const side of [-1,1])box(x+side*(w/2-.027),h/2,0,.054,h,d,'darkwood');
+ for(const y of [.42,.69,.975])box(x,h*y,0,w,.054,d,'darkwood');
+ for(let i=-2;i<=2;i++)box(x+i*w*.15,h*.70,0,.022,h*.55,.064,'oak');
+}
 function sign(text,x,y,z,w,h,o={}){
  const group=new T.Group(),c=document.createElement('canvas'),aspect=w/h;
  c.width=aspect>1?1024:Math.max(80,Math.round(768*aspect));c.height=aspect>1?Math.max(80,Math.round(1024/aspect)):768;
@@ -127,7 +158,7 @@ function exteriorWalkable(x,z){
 const streetGrade=-.34, stepRise=.17, stepGoing=.39;
 function platformRun(x,apron){
   if(x< -7.93-apron || x>11.36+apron)return -Infinity;
-  return x<2.86-apron ? 8.04+apron : 9.38+apron;
+  return 8.04+apron;
 }
 function exteriorHeight(x,z){
   if(!exteriorWalkable(x,z))return null;
@@ -143,10 +174,11 @@ function exteriorZone(x,z){
   if(inEastGate(x,z))return '右侧通院门';
   if(x>23.03 && z<7.85)return '门外右巷';
   if(Math.abs(x-teaX)<1.9 && Math.abs(z-teaZ)<1.5)return '街边茶摊';
-  if(z>16.15 && Math.abs(x)<6.55)return '怡红楼前';
+  if(z>yihongPorchZ-1.67 && Math.abs(x)<6.55)return '怡红楼前';
   return '客栈门前';
 }
-const teaX=3.78,teaZ=15.99;
+const yihongPorchZ=14.92;
+const teaX=3.78,teaZ=yihongPorchZ-1.42;
 function buildFacade() {
   const V = THREE, TAU = Math.PI * 2;
   let state = 123478;
@@ -237,6 +269,8 @@ function buildFacade() {
     collider(s*2.14,1.70,6.06,1.0,3.4,.18);
     box(s*2.77,1.84,6.04,.17,3.65,.29,'timber');
   }
+  swingDoor(0,.13,6.05,3.26,3.25,{name:'客栈正门',direction:-1,depth:.12,
+    build:(x,w,h)=>leaf(x,0,0,w,h)});
   box(0,3.55,5.99,16,.35,.38,'timber');
   box(0,3.96,5.99,16,.55,.31,'timber');
   // The upper story sits back under a broad, low grey-tile roof.
@@ -337,12 +371,11 @@ function buildFacade() {
   detailGeo(bp,bt,bi,fabric('#cba354'));
   const flagGroup=new V.Group();for(const ob of scene.children.slice(bannerStart))flagGroup.add(ob);
   flagGroup.position.set(bannerX,3.17,bannerZ);flagGroup.rotation.y=.83;scene.add(flagGroup);
-  // Each tread is made from individual weathered stone slabs bedded in dark mortar. The right bay
-  // makes a deeper landing in front of the courtyard gate. Widths are shared with the walk surface.
+  // Individual stone slabs follow the same straight edge as the walk surface.
   function terraceBand(apron,top){
-    const left=-7.93-apron,corner=2.86-apron,right=11.36+apron;
+    const left=-7.93-apron,right=11.36+apron;
     const treadMaterial=mat('stone').clone();treadMaterial.color.set('#c4baa6');treadMaterial.userData.tileSize=1.93;
-    const back=5.72,front=platformRun(left+.25,apron),extended=platformRun(right-.25,apron);
+    const back=5.72,front=platformRun(left+.25,apron);
     function slabs(l,r,z0,z1){
       box((l+r)*.5,top-stepRise*.53,(z0+z1)*.5,r-l,stepRise,z1-z0,'stonefloor');
       let z=z0,row=0;
@@ -355,18 +388,17 @@ function buildFacade() {
         }z+=depth;row++;
       }
     }
-    slabs(left,8,back,front);slabs(corner,8,front,extended);
-    slabs(8,right,7.00,extended);
+    slabs(left,8,back,front);
+    slabs(8,right,7.00,front);
     // Individual edge stones reveal the two risers even when looking along the platform.
-    for(let xx=left;xx<corner-.005;){const width=Math.min(1.05+rnd()*.65,corner-xx);box(xx+width/2,top-.093,front-.037,Math.max(.006,width-.013),.14,.08,treadMaterial);xx+=width}
-    for(let xx=corner;xx<right-.005;){const width=Math.min(1.05+rnd()*.65,right-xx);box(xx+width/2,top-.093,extended-.037,Math.max(.006,width-.013),.14,.08,treadMaterial);xx+=width}
+    for(let xx=left;xx<right-.005;){const width=Math.min(1.05+rnd()*.65,right-xx);box(xx+width/2,top-.093,front-.037,Math.max(.006,width-.013),.14,.08,treadMaterial);xx+=width}
   }
   terraceBand(stepGoing,-stepRise);terraceBand(0,0);
   box(0,.016,6.02,3.16,.04,.18,'timber');
   // The flanking street is below the hall floor, exposing its masonry footing.
   box(-8.00,-.19,-1,.34,.38,14.31,'brick');
   box(.02,-.19,-8.03,16,.38,.33,'brick');
-  box(23,-.19,-1,.35,.38,16.16,'brick');box(15.55,-.19,-9,15.2,.38,.34,'brick');
+  box(23,-.19,-1,.35,.38,16.16,'brick');box(15.55,-.19,-9,15.2,.38,.30,'brick');
   function bench(x,z,w){
     solid(x,.52,z,w,.14,.44,'oak');for(let s of [-1,1]){
       const xx=x+s*(w*.5-.25);for(const j of [-1,1])beam(xx+.055*s,.46,z+j*.12,xx+.1*s,.015,z+j*.19,.092,.087,'timber');
@@ -434,13 +466,16 @@ function buildFacade() {
   // Opposite and neighbouring houses keep the street enclosed when the visitor turns around.
   function plainShop(x,z,w,d,h,yaw){
     const front=z+yaw*d/2;
-    solid(x,h/2,z,w,h,d,'plaster');
-    for(let i=-1;i<=1;i++){
+    const entry=w*.245,head=h*.855,side=(w-entry)/2;
+    for(const sign of [-1,1])solid(x+sign*(w+entry)/4,h/2,z,side,h,d,'plaster');
+    solid(x,(head+h)/2,z,entry,h-head,d,'plaster');
+    solid(x,head/2,z-yaw*(d-.22)/2,entry,head,.22,'plaster');
+    swingDoor(x,0,front,entry,head,{name:'街边铺门',single:true,direction:-yaw,open:false});
+    for(const i of [-1,1]){
       let xx=x+i*w*.31;
       box(xx,h*.48,front+yaw*.05,w*.245,h*.75,.10,'darkwood');
-      if(i===0){for(let j=0;j<6;j++)box(xx+(j-2.5)*w*.038,h*.47,front+yaw*.12,w*.037,h*.72,.09,'timber')}
-      else {for(let j=0;j<7;j++)box(xx+(j-3)*w*.030,h*.64,front+yaw*.12,.044,h*.39,.08,'oak');
-        for(let j=0;j<3;j++)box(xx,h*(.49+j*.14),front+yaw*.13,w*.218,.048,.08,'oak')}
+      for(let j=0;j<7;j++)box(xx+(j-3)*w*.030,h*.64,front+yaw*.13,.044,h*.39,.08,'oak');
+      for(let j=0;j<3;j++)box(xx,h*(.49+j*.14),front+yaw*.13,w*.218,.048,.08,'oak');
     }
     for(let s of [-1,1])box(x+s*(w*.5-.11),h*.49,front+yaw*.11,.20,h,.21,'timber');
     fullRoof(x,z,w+.56,d/2+.49,h+.08,d*.18,false);
@@ -453,13 +488,13 @@ function buildFacade() {
     }
 
   }
-  // Aperture in both skins of the courtyard boundary. The two open leaves are folded into the jambs
+  // The two open leaves of the courtyard gate are folded into the jambs
   // so the threshold remains clear from the stone landing into the yard.
   placeYardPart('hall',()=>{
     solid(8.09,1.64,6.57,.34,3.28,1.16,'brick');
   },true);
   placeYardPart('east',()=>{
-    const streetSpans=eastWallRuns(8.22,-23.22,-8,-10.87,-8.93).map(([a,b])=>[-b,-a]);
+    const streetSpans=eastWallRuns(8.22,-23.22,-8,-8.93).map(([a,b])=>[-b,-a]);
     for(const [lo,hi] of streetSpans){
       const mid=(lo+hi)/2,w=hi-lo;
       solid(mid,1.45,7.22,w,3.65,.22,'brick');
@@ -474,11 +509,8 @@ function buildFacade() {
     for(const q of [-1,1]){
       const xx=9.90+q*1.01;solid(xx,1.43,7.21,.19,2.86,.34,'timber');
       box(xx,.139,7.23,.245,.278,.46,'stone');
-      const xxLeaf=9.90+q*.867;
-      solid(xxLeaf,1.31,6.74,.07,2.62,.84,'timber');
-      for(let j=0;j<5;j++)box(xxLeaf-q*.048,1.32,6.39+j*.159,.027,2.60,.142,'timber');
-      for(let h of [.42,1.95])box(xxLeaf-q*.062,h,6.74,.036,.11,.82,'darkwood');
     }
+    swingDoor(9.90,.04,7.20,1.82,2.62,{name:'后院侧门',direction:-1,open:false});
     box(9.90,2.83,7.21,2.30,.21,.44,'darkwood');
     smallTiles(9.90,7.04,2.67,.75,2.99,.26,1,false);
   },true);
@@ -488,16 +520,15 @@ function buildFacade() {
   // The storehouse opposite the inn has its own sign and a recessed door under a narrow gallery.
   plainShop(-16.04,-1.50,8.05,14.45,3.20,1);
   plainShop(-25.72,1.32,10.16,8.73,3.07,1);
-  plainShop(-12.36,20.41,9.80,5.72,3.37,-1);
   plainShop(11.69,21.13,11.65,6.01,3.17,-1);
-  const crimson='#79504a', porch=17.82;
-  plainShop(.0,21.90,12.65,5.92,4.24,-1);
+  const crimson='#79504a', porch=yihongPorchZ;
+  plainShop(0,porch+4.08,12.65,5.92,4.24,-1);
   for(const x of [-5.61,-2.23,2.23,5.61]){
     cyl(x,1.86,porch,.115,.14,3.63,'redwood');collider(x,1.65,porch,.27,3.3,.27);
     box(x,.16,porch,.43,.32,.43,'stone');
     for(const s of [-1,1])beam(x,3.08,porch,x+.47*s,3.53,porch,.106,.09,'redwood');
   }
-  smallTiles(0,19.18,13.05,1.79,3.69,.52,-1,false);
+  smallTiles(0,porch+1.36,13.05,1.79,3.69,.52,-1,false);
   box(0,3.48,porch,12.2,.18,.17,'redwood');
   sign('樓紅怡',0,3.03,porch-.09,2.85,.74,{bg:'#593a33',ink:'#d1af71'}).rotation.y=Math.PI;
   for(const x of [-4.14,4.14]){
@@ -528,25 +559,42 @@ function buildFacade() {
     box(x,h+.035,z,w+.085,.12,d+.085,'stonefloor');
     box(x,h+.13,z,w+.16,.14,d+.16,'tile');
   }
+  function gatedWall(x,z,length,depth,height,alongX,gates){
+    const center=alongX?x:z;
+    let start=center-length/2;
+    for(const [at,width,head] of gates){
+      const left=at-width/2,right=at+width/2;
+      wallSpan(start,left);
+      if(height>head)solid(alongX?at:x,(height+head)/2,alongX?z:at,
+        alongX?width:depth,height-head,alongX?depth:width,'brick');
+      swingDoor(alongX?at:x,0,alongX?z:at,width,head,{
+        name:'街巷院门',angle:alongX?0:Math.PI/2,open:false
+      });
+      start=right;
+    }
+    wallSpan(start,center+length/2);
+    function wallSpan(a,b){
+      const mid=(a+b)/2;
+      yardWall(alongX?mid:x,alongX?z:mid,alongX?b-a:depth,alongX?depth:b-a,height);
+    }
+  }
   // Low rear wall screens courtyards with uneven ridge heights beyond it.
-  yardWall(6.93,-13.17,40.33,.31,2.85);
+  gatedWall(6.93,-13.17,40.33,.31,2.85,true,[[-8.67,1.69,2.35],[16.55,1.53,2.22]]);
   yardWall(-12.30,-10.72,.31,4.70,3.35);
   yardWall(-12.30,-6.99,.31,2.70,3.35,'plaster');
   yardWall(-7.98,-8.64,.31,1.24,3.72);
   yardWall(.00,-9.11,16.10,.25,3.47);
-  yardWall(27.08,-2.63,.32,21.33,3.33);
+  gatedWall(27.08,-2.63,21.33,.32,3.33,false,[[.49,1.57,2.31]]);
   yardWall(31.81,8.06,9.72,.30,3.11,'plaster');
-  yardWall(-24.28,8.02,.33,20.25,3.12);
-  yardWall(31.71,12.78,.38,9.64,3.48);
+  gatedWall(-24.28,8.02,20.25,.33,3.12,false,[[10.1,2.58,2.91]]);
+  gatedWall(31.71,12.78,9.64,.38,3.48,false,[[12.02,2.24,2.67]]);
   const lane=girlsLane,g=girlsLive;
-  const [frontLeft]=girlsToWorld(g.side,g.far);
-  const [rearLeft]=girlsToWorld(g.bed,g.near),[rearRight]=girlsToWorld(g.outer,g.near);
+  const [rearLeft]=girlsToWorld(g.side,g.near),[rearRight]=girlsToWorld(g.outer,g.far);
   // The back lot boundary meets the bedroom on either side; it must not cross the furnished interior.
   for(const [a,b] of [[12.97,rearLeft-.12],[rearRight+.12,31.79]]){
     if(b>a)yardWall((a+b)/2,17.54,b-a,.32,3.32,'plaster');
   }
   laneFloor((lane.start+lane.end)/2,(lane.left+lane.right)/2,lane.end-lane.start,lane.right-lane.left,'earth',2.5,-.014);
-  if(frontLeft>lane.start)yardWall((lane.start+frontLeft)/2,lane.right,frontLeft-lane.start,.22,2.65,'brick');
   yardWall(-22.15,17.54,10.12,.32,3.17);
   // Shop side walls are visible at the first turn. These screens have a real sill depth and projecting lintel.
   function sideWindow(x,z,y,w,h,facing){
@@ -559,22 +607,6 @@ function buildFacade() {
   sideWindow(-11.977,-4.91,1.97,1.34,1.00,1);
   sideWindow(-8.16,-4.13,2.32,1.78,1.12,-1);
   sideWindow(26.88,-5.79,1.95,1.84,1.28,-1);
-  function gate(x,z,w,h,angle=0){
-    const start=scene.children.length;
-    box(0,h*.51,0,w+.33,h+.17,.205,'timber');
-    for(let j=0;j<10;j++)box((j-4.5)*w/10,h/2,.13,w*.097,h,.05,j<5?'timber':'oak');
-    for(let s of [-1,1]){
-      box(s*(w*.5+.13),h*.51,.14,.15,h+.17,.17,'timber');
-      const ring=new V.Mesh(new V.TorusGeometry(.066,.013,6,14),mat('iron'));ring.position.set(s*.091,h*.49,.233);scene.add(ring);
-    }
-    box(0,h+.12,.10,w+.56,.16,.32,'darkwood');box(0,h+.23,.06,w+.71,.11,.68,'tile');
-    const g=new V.Group();for(const m of scene.children.slice(start))g.add(m);g.position.set(x,0,z);g.rotation.y=angle;scene.add(g);
-  }
-  gate(-8.67,-13.00,1.69,2.35);
-  gate(16.55,-12.99,1.53,2.22);
-  gate(26.90,.49,1.57,2.31,-Math.PI/2);
-  gate(-24.08,10.1,2.58,2.91,Math.PI/2);
-  gate(31.49,12.02,2.24,2.67,-Math.PI/2);
   // The behind-the-scenes view down the alley shows several differently sized paper notices hung along a dark wall.
   const titles=['告示','曉諭','招領','告示','啟事','告示','榜文'];
   const paperColors=['#c1ad80','#cdc29c','#ab6855','#cdbc92','#d4c6aa','#c6ae87','#d0c4a3'];
@@ -613,6 +645,10 @@ function buildFacade() {
   box(-14.13,2.97,wallSouth-.15,6.11,.12,.44,'tile');
   solid(-17.12,1.47,(wallSouth+5.74)/2,.28,2.94,wallSouth-5.74,noticeClay);
   box(-17.12,2.97,(wallSouth+5.74)/2,.38,.12,wallSouth-5.74+.08,'tile');
+  // Close the south corner at the former shopfront.
+  const cornerZ=17.55,cornerEast=-6.33,cornerWest=-17.12;
+  yardWall(wallX,(wallSouth+cornerZ)/2,wallWidth,cornerZ-wallSouth+.32,2.94,noticeClay);
+  yardWall((cornerWest+cornerEast)/2,cornerZ,cornerEast-cornerWest+.32,wallWidth,2.94,noticeClay);
   // The posters all face approaching pedestrians and continue around their right-hand turn.
   const noticeZ=[13.17,12.51,11.97,11.30,10.77,10.06,9.52,8.95,8.30,7.77,7.12,6.05,5.36,4.76,3.96];
   noticeZ.forEach((z,i)=>notice(noticeX,1.64+(rnd()-.5)*.21,z,i,Math.PI/2));
@@ -919,17 +955,19 @@ function buildInterior(){
     wallBand(guestGallery.front,6,3.4,5.59);wallBand(-8,6,5.59,6.96);
     for(const z of [guestGallery.back,guestGallery.front])B(z,4.50,-7.88,.085,2.20,.22,'timber');
     B((guestGallery.back+guestGallery.front)/2,5.64,-7.88,guestHallOpening[1]+.18,.14,.22,'oak');
+    swingDoor(7.99,3.4,(guestGallery.back+guestGallery.front)/2,guestHallOpening[1]-.04,2.17,
+      {name:'二楼回廊门',angle:Math.PI/2,direction:-1,build:latticeLeaf});
     function curtainedDoor(center,width,fabric){
       for(let s of [-1,1]){
         B(center+s*width/2,1.34,-7.86,.11,2.70,.22,'timber');
-        const geo=new T.PlaneGeometry(width*.39,2.55,16,15),p=geo.attributes.position;
-        for(let i=0;i<p.count;i++){
-          let q=p.getX(i),h=p.getY(i),t=(h+1.275)/2.55;
-          p.setXYZ(i,q*(.25+.75*t*t)+s*(.20-.20*t*t),h,.055*Math.cos(q*44)-.025*Math.cos(h*3));
-        }
-        geo.computeVertexNormals();const o=new T.Mesh(geo,fabric);
-        o.rotation.y=-Math.PI/2;o.position.set(7.76,1.38,center+s*width*.31);scene.add(o);
       }
+      swingDoor(7.87,.06,center,width-.10,2.55,{name:center>0?'通后院的蓝帘':'通厨房的花帘',
+        angle:Math.PI/2,direction:1,build:(x,w,h)=>{
+          const geo=new T.PlaneGeometry(w,h,16,12),positions=geo.attributes.position;
+          for(let i=0;i<positions.count;i++)positions.setZ(i,.055*Math.cos(positions.getX(i)*44));
+          geo.computeVertexNormals();
+          const cloth=new T.Mesh(geo,fabric);cloth.position.set(x,h/2,0);scene.add(cloth);
+        }});
       B(center,2.72,-7.82,width+.22,.14,.22,'timber');
     }
     curtainedDoor(1,1.80,valance);curtainedDoor(-6.25,1.55,pattern);
@@ -1186,10 +1224,10 @@ function buildInterior(){
 
 </script>
 <script>
-// Beyond the shed, both faces of the divider open across the yard between the two bedroom doors.
-function eastWallRuns(u,lo,hi,gateLo,gateHi){
+// Leave the lane open behind the drying shed, up to the far end of the bedroom crossing.
+function eastWallRuns(u,lo,hi,gateHi){
   const [side,depth]=yardOffset('east');
-  return [[lo,-girlsLane.crossEnd],[-girlsLane.crossStart,gateLo],[gateHi,hi]].flatMap(([a,b])=>
+  return [[lo,-girlsLane.crossEnd],[gateHi,hi]].flatMap(([a,b])=>
     boundarySpans('east','z',u+side,depth,(a+b)/2,b-a,girlsLive));
 }
 function buildYard(){
@@ -1313,6 +1351,7 @@ function buildYard(){
     wall((x0+lo)/2,1.59,z,lo-x0,3.18,.18);wall((hi+x1)/2,1.59,z,x1-hi,3.18,.18);wall(doorX,2.75,z,span,.86,.18);
     for(const x of [lo-.02,hi+.02])box(x,1.15,z,.10,2.30,.25,dark);
     box(doorX,2.33,z,span+.17,.14,.25,dark);
+    swingDoor(doorX,0,z,span-.04,2.24,{name:'厨房与秀才房之间的门',single:true});
   }
   function girlsFurniture(build){
     const start=scene.children.length,mark=walls.length;build();
@@ -1372,14 +1411,10 @@ function buildYard(){
           panelWindow(x+(along?c:0),b+h/2,z+(along?0:c),w,h,!along,insetLattice);
           part(c,b,w+.16,.093,v.thick+.19,0,plank);
           const px=x+(along?c:0),pz=z+(along?0:c);collider(px,b+h/2,pz,along?w:.085,h,along?.085:w);
-        }else if(id==='wReturn'&&along){
-          // The plank leaf folds against the inside jamb, leaving the full approach from the passage.
-          const leafX=x+c+w/2-.05,leafZ=z+inside*(w*.44+.09);
-          solid(leafX,h*.48,leafZ,.075,h*.96,w*.85,'darkwood');
-          for(let j=0;j<5;j++)box(leafX+.036,h*.48,leafZ+(j-2)*w*.165,.025,h*.95,w*.162,'timber');
-          for(let j=0;j<5;j++)box(leafX-.045,h*.49,leafZ+(j-2)*w*.16,.022,h*.9,.015,'timber');
-          for(const y of [h*.24,h*.72])for(const face of [-1,1])box(leafX+face*.057,y,leafZ,.041,.083,w*.83,dark);
-          box(x+c,.041,z,w-.02,.058,.3,'stonefloor');
+        }else{
+          swingDoor(x+(along?c:0),.045,z+(along?0:c),w-.035,h-.06,
+            {name:'小郭和小贝的房门',angle:along?0:Math.PI/2,direction:along?inside:-inside,single:true});
+          if(along)box(x+c,.041,z,w-.02,.058,.3,'stonefloor');
         }
       }
     }
@@ -1405,7 +1440,7 @@ function buildYard(){
   });
   // The gate on the street has its own timber frame. Leave an open passage all the way to the court.
   placeYardPart('east',()=>{
-    for(const [a,b] of eastWallRuns(8,-23.02,-8,-10.80,-9)){
+    for(const [a,b] of eastWallRuns(8,-23.02,-8,-9)){
       wall(8,2.01,(a+b)/2,.24,4.02,b-a);
     }
   });
@@ -1465,9 +1500,6 @@ function buildYard(){
   placeYardPart('rear',()=>{
     for(let x of [-.52,2.62])panelWindow(x,2.07,-22.86,1.5,1.50);
   });
-  placeYardPart('east',()=>{
-    panelWindow(7.85,2.02,-11.86,1.65,1.43,true);
-  });
   // Keep the rear wall for stored farm tools; the two bedchamber doors are the side openings.
   for(const [index,length] of [1.66,1.89,1.52].entries()){
     const x=1.5+.27*index;
@@ -1515,30 +1547,6 @@ function buildYard(){
         const a=i*Math.PI/4;ell(x+r*.42*Math.cos(a),.88+r*.72,z+r*.42*Math.sin(a),r*.64,r*.71,r*.64,'#b78e50');
       }
       cyl(x,.88+r*1.49,z,.023,.031,.07,'#63593b',7);
-    }
-  });
-  // A timber drying rail continues out from the mill-side post. Tied husks drape over the grain.
-  placeYardPart('shed',()=>{
-    const x=6.03,underRoof=-11.91,end=-15.45,railY=2.38;
-    beam(x,railY,underRoof,x,railY,end,.112,.13,plank);
-    beam(x,2.52,underRoof,7.41,2.52,underRoof,.10,.11,plank);
-    cyl(x,railY/2,end,.075,.094,railY,plank,12);
-    collider(x,railY/2,end,.19,railY,.19);
-    beam(x,railY-.48,end,x,railY-.05,end+.42,.063,.08,plank);
-    for(let bunch=0;bunch<6;bunch++){
-      const z=underRoof-.37-bunch*.54;
-      for(let ear=0;ear<2+bunch%2;ear++){
-        const side=ear%2?1:-1,px=x+side*.055,pz=z+(ear-1)*.075;
-        const y=railY-.21-.044*((bunch+ear)%3);
-        beam(x,railY+.061,z,px,y+.105,pz,.020,.023,'#baab84');
-        const c=addGeo(cob,px,y-.17,pz,kernels);
-        c.scale.set(1.12,1.12,1.12);c.rotation.z=side*.20;
-        for(const angle of [0,2.3,4.4]){
-          const leaf=addGeo(husk,px+.031*Math.cos(angle),y+.12,pz+.031*Math.sin(angle),huskMat);
-          leaf.rotation.set(.12,angle+bunch,Math.PI+side*.25);
-          leaf.scale.set(1.3,1.35+ear*.18,1);
-        }
-      }
     }
   });
   const mx=4.65,mz=-12.50,wx=.75,wz=-12.50;
@@ -1660,10 +1668,9 @@ function buildYard(){
     bench(-.24,-22.32,2.23,.63,.82);
     for(let i=0;i<5;i++){const x=-.91+(i%3)*.38,z=-22.37+(i%2)*.17;ell(x,1+(i>3?.13:0),z,.17,.14,.16,i%3?'#a87541':'#93835c');cyl(x,1.12+(i>3?.13:0),z,.024,.033,.08,'#706840',7)}
   });
-  // Stack straw on the street side of the alley wall, clear of the door axis.
-  const strawU=girlsLane.right+2.05;
-  const stacks=[[3.56,-22.63,1.46,1.95],[strawU,-14.5,1.41,2.29],[strawU,-15.72,1.33,1.71]];
-  for(const [x,z,w,h] of stacks){
+  // Straw beside the rear courtyard wall.
+  {
+    const [x,z,w,h]=[3.56,-22.63,1.46,1.95];
     const stack=vessel(x,0,z,[[w*.51,0],[w*.53,h*.28],[w*.42,h*.64],[w*.16,h*.94],[.035,h]],reed,19);
     stack.scale.z=.52;
     const strands=[];
@@ -1690,17 +1697,8 @@ function buildYard(){
     hungCloth(-.99,.73,1.27,'#713c35');hungCloth(-.12,.78,1.33,'#4d785d');hungCloth(.72,.72,1.25,'#92825d');
   });
   const sieve=cyl(-1.14,.44,-20.32,.43,.41,.067,basketMat,32);sieve.rotation.z=1.4;
-  function roomDoor(x,z,facesEast){
-    const side=facesEast?1:-1;
-    for(const s of [-1,1]){
-      const leafX=x-side*.39,leafZ=z+s*.81;
-      solid(leafX,1.13,leafZ,.73,2.26,.075,plank);
-      box(leafX,1.47,leafZ-s*.045,.51,.70,.034,insetLattice);
-      box(leafX,.62,leafZ-s*.043,.54,.65,.04,dark);
-      cyl(leafX-side*.24,1.03,leafZ-s*.06,.033,.033,.057,'brass',8);
-    }
-  }
-  placeYardPart('men',()=>roomDoor(west,-18.97,true));
+  placeYardPart('men',()=>swingDoor(west,0,-18.97,1.65,2.27,
+    {name:'大嘴和秀才的房门',angle:Math.PI/2,direction:-1,build:latticeLeaf}));
   placeYardPart('kitchen',()=>{
   // The kitchen doorway on the court side carries paper door-guard prints and strings of peppers.
   const fadedDoor=painted(96,384,(g,w,h)=>{
@@ -1710,23 +1708,14 @@ function buildYard(){
       g.fillRect(random()*w,random()*h,.5+random()*2.5,3+random()*100);
     }
   });
-  for(const s of [-1,1]){
-    // Each leaf opens towards the kitchen when the walker reaches the doorway.
-    const hinge=new T.Group();
-    hinge.position.set(kitchenFront-.035,0,kitchenDoor+s*.725);
-    scene.add(hinge);
-    for(let i=0;i<4;i++){
-      const board=box(0,1.145,-s*(.092+i*.18),.075,2.25,.177,fadedDoor);
-      hinge.add(board);
-    }
-    // Plane UVs face the courtyard so the printed guards are upright.
-    const face=new T.Mesh(new T.PlaneGeometry(.35,.57),print);
-    face.rotation.y=Math.PI/2;face.position.set(.053,1.57,-s*.362);
-    hinge.add(face);
-    for(const mesh of hinge.children){mesh.userData.swingDoor=true;mesh.castShadow=false}
-    kitchenLeaves.push({hinge,side:s});
-    collider(kitchenFront-.39,1.14,kitchenDoor+s*.72,.72,2.28,.075);
-    for(let j=0;j<2;j++)for(let i=0;i<14;i++){chili(kitchenFront+.175+Math.sin(i*2)*.054,2.49-i*.046,kitchenDoor+s*(.91+j*.15)+Math.cos(i*2)*.064,i)}
+  swingDoor(kitchenFront-.035,0,kitchenDoor,1.44,2.25,
+    {name:'厨房院门',angle:Math.PI/2,direction:-1,build:(x,w,h,d)=>{
+      for(let i=0;i<4;i++)box(x+w*((i+.5)/4-.5),h/2,0,w/4-.004,h,d,fadedDoor);
+      const face=new T.Mesh(new T.PlaneGeometry(.35,.57),print);
+      face.position.set(x,1.57,.053);scene.add(face);
+    }});
+  for(const s of [-1,1])for(let j=0;j<2;j++)for(let i=0;i<14;i++){
+    chili(kitchenFront+.175+Math.sin(i*2)*.054,2.49-i*.046,kitchenDoor+s*(.91+j*.15)+Math.cos(i*2)*.064,i);
   }
   });
   // Low masonry range, layered steamer and second black wok, shaped after the surviving set.
@@ -1939,6 +1928,10 @@ function buildYard(){
   box(-5.39,.80,-21.77,.23,.063,.11,'iron');
   // Dazui's masonry kang has a sleeping end and a clear mat under the low table.
   const kangX=-2.75,kangZ=-16.27;
+  // The round post meets the ceiling beam above the outer corner of the kang.
+  const kangPostX=kangX-1.14,kangPostZ=kangZ-1.67;
+  cyl(kangPostX,1.56,kangPostZ,.15,.175,3.12,plank,24);
+  collider(kangPostX,1.56,kangPostZ,.35,3.12,.35);
   solid(kangX,.33,kangZ,1.96,.66,3.28,'brick');
   box(kangX,.673,kangZ,2.00,.066,3.32,'oak');
   box(kangX,.717,kangZ,1.94,.028,3.26,reed);
@@ -2129,23 +2122,8 @@ function buildChamber(){
  for(const z of [doorLo,doorHi])B(recess,1.16,z,.25,2.34,.105,dark);
  B(recess,2.32,doorZ,.24,.13,doorWidth+.17,dark);
  B(recess,.017,doorZ,.24,.034,doorWidth,'timber');
- for(const side of [-1,1]){
-   const z=doorZ+side*(doorWidth/2-.055),len=doorWidth/2-.048,x=recess-len/2;
-   B(x,1.09,z,len,2.18,.068,dark);
-   for(const face of [-1,1]){
-     const zz=z+.038*face;
-     B(x,1.57,zz,len-.11,.94,.014,paleGlass);
-     for(const end of [-1,1]){
-       B(x+end*len*.33,1.57,zz+face*.01,.024,.88,.024,elm);
-       B(x,1.57+end*.315,zz+face*.01,len-.105,.023,.024,elm);
-       B(x+end*len*.22,1.57,zz+face*.017,.017,.64,.021,dark);
-       B(x,1.57+end*.238,zz+face*.017,len*.60,.017,.021,dark);
-       B(x+end*len*.34,.59,zz,.025,.74,.02,elm);
-       B(x,.59+end*.34,zz,len*.69,.031,.02,elm);
-     }
-   }
-   collider(x,y0+1.09,z,len,2.18,.07);
- }
+ swingDoor(recess,y0,doorZ,doorWidth-.11,2.18,
+   {name:'佟湘玉的房门',angle:Math.PI/2,direction:-1,build:latticeLeaf});
  // Episode 16, 39:01: the long open face of the canopy bed and the two cupboard doors face the tea table.
  {
    const bx=8.88,bz=-7.48,bw=1.48,bd=2.05;
@@ -2440,15 +2418,8 @@ function buildGuestRoom(){
  for(const z of [jambLo,jambHi])B(west,doorTop/2,z,.25,doorTop+.04,.10,dark);
  B(west,doorTop+.032,doorZ,.25,.13,doorWidth+.18,dark);
  B(west,.016,doorZ,.27,.032,doorWidth,'oak');
- for(const side of [-1,1]){
-   const len=doorWidth/2-.06,x=west+.06+len/2,z=doorZ+side*(doorWidth/2-.035);
-   collider(x,floor+doorTop/2,z,len,doorTop,.08);
-   B(x,.455,z,len,.88,.085,dark);B(x,.455,z,len-.12,.65,.106,'timber');
-   for(const dx of [-1,1])B(x+dx*(len/2-.032),doorTop/2,z,.064,doorTop,.099,dark);
-   for(const y of [.91,1.03,doorTop-.045])B(x,y,z,len,.078,.10,dark);
-   B(x,1.60,z,len-.11,1.07,.03,'paper');
-   for(const face of [-1,1])latticePane(x,1.60,z+face*.028,len-.11,1.07);
- }
+ swingDoor(west+.06,floor,doorZ,doorWidth-.07,doorTop-.04,
+   {name:'二楼客房门',angle:Math.PI/2,build:latticeLeaf});
  // Under the courtyard window: three red-backed panels, a bolster and a folded guest quilt.
  const seatZ=front-.64,seatW=3.04;
  table(winX,seatZ,seatW,1.04,.49);
@@ -2580,7 +2551,7 @@ function renderWorld(){if(!frameTarget){renderer.render(scene,camera);return}ren
 <script>
 const $=id=>document.getElementById(id);
 const shots=[
- {name:'客栈门前',x:-.86,z:16.10,y:0,to:[-.65,1.93,6],fov:76},
+ {name:'客栈门前',x:-.86,z:yihongPorchZ-1.72,y:0,to:[-.65,1.93,6],fov:84},
  {name:'大堂长桌',x:-5.65,z:-.78,y:0,to:[4.5,1.80,-1.60],fov:55},
  {name:'账房柜台',x:.51,z:-3.21,y:0,to:[-1.21,1.65,-7.4],fov:61},
  {name:'二楼回廊',x:7.27,z:-5.38,y:3.4,to:[-1,1.3,-.34],fov:66},
@@ -2600,10 +2571,10 @@ const shots=[
  {name:'临窗堂座',x:1.15,z:.78,y:0,to:[5.03,1.39,4.48],fov:64},
  {name:'门槛看大堂',x:0.12,z:7.35,y:0,to:[.52,.64,2.55],fov:64},
  {name:'门外右巷',x:24.76,z:7.48,y:0,to:[24.8,1.53,-1.39],fov:62},
- {name:'后院井边',get x(){return -wallPosition('well')[1]+1.45},get z(){return wallPosition('well')[0]-3.05},y:0,get to(){return [this.x-1.45,.60,this.z+2.05]},fov:57},
+ {name:'后院井边',get x(){return -wallPosition('well')[1]+1.45},get z(){return wallPosition('well')[0]+1.05},y:0,get to(){return [this.x-1.45,.60,this.z-2.05]},fov:57},
  {name:'秀才床头',x:19.98,z:-7.04,y:0,to:[22.8,1.89,-7.04],fov:55},
  {name:'秀才和大嘴门口看小院',get x(){return 18.97-yardOffset('men')[1]},get z(){return -2.83+yardOffset('men')[0]},y:0,get to(){return [this.x-1.87,1.25,this.z+11.03]},fov:68},
- girlsShot('小郭房门看秀才房',70,()=>{
+ girlsShot('小郭房门口',70,()=>{
    const door=girlsDoors.find(d=>d.id==='wReturn')||girlsDoors[0]||{
      x:girlsEntryX,z:girlsEntryZ,along:girlsEntry.axis==='x',inside:1
    };
@@ -2654,11 +2625,22 @@ function nearbyDoor(){
  const u=z+1,v=-x;
  if(menDoors.some(d=>besideDoor(d,u,v,0,1.85,.4)))return '院门内是李大嘴和吕秀才的房间';
  const [roomX,roomZ]=yardToGirls(u,v);
- if(girlsDoors.some(d=>besideDoor(d,roomX,roomZ,0,2.6,1.55)))return '小郭和小贝的房门开在巷边，对面是大嘴和秀才的房间';
+ if(girlsDoors.some(d=>besideDoor(d,roomX,roomZ,0,2.6,1.55)))return '小郭和小贝的房门';
  if(eastDoors.some(d=>besideDoor(d,u,v,0,3.3,.4)))return inEastGate(x,z)?'穿过侧门即可进后院':'穿过巷口即可进后院';
  return ''
 }
-function syncCamera(){positionKitchenDoors();camera.rotation.order='YXZ';camera.rotation.set(pitch,yaw,0);camera.position.copy(position);camera.updateMatrixWorld();$('location').textContent=zone();$('hint').textContent=nearbyDoor()||walkHint}
+function syncCamera(){
+ camera.rotation.order='YXZ';camera.rotation.set(pitch,yaw,0);camera.position.copy(position);camera.updateMatrixWorld();
+ $('location').textContent=zone();
+ const door=doorInReach(),button=$('doorAction');
+ button.hidden=!door;
+ if(door){
+   const label=door.open?'关门':'开门';
+   button.textContent=label;button.setAttribute('aria-label',label+' · '+door.name);
+ }
+ const hint=door?'按 E 或点按钮开关门':nearbyDoor()||walkHint;
+ if($('hint').textContent!==hint)$('hint').textContent=hint;
+}
 // Both street entrances share a raised porch. Inside each threshold, these
 // dimensions build the visible treads and give the walker the same foot levels.
 const entryFlights=[
@@ -2696,14 +2678,18 @@ function walkHeight(x,z,previous){
  const outside=exteriorHeight(x,z);
  return outside===null?interiorHeight(x,z,previous):outside+2*stepRise
 }
+function blocksStep(c,x,z,level){
+ const radius=.179;
+ return Math.abs(x-c.x)<c.w*.5+radius&&Math.abs(z-c.z)<c.d*.5+radius
+   &&level+1.58>c.y-c.h*.5&&level+.20<c.y+c.h*.5;
+}
 function advance(x,z){
  const insideHall=x>=-8&&x<=8.12&&z>=-8.1&&z<=6.32;
  const insideWing=x>=7.9&&x<=23&&z>=-9&&z<=7;
  if(!insideHall&&!insideWing&&!(level>3.1&&inChamber(x,z))&&!inGirlsRoom(x,z)&&!exteriorWalkable(x,z))return false;
  const next=walkHeight(x,z,level);
  if(Math.abs(next-level)>.28)return false;
- const radius=.179;
- if(walls.some(c=>Math.abs(x-c.x)<c.w*.5+radius&&Math.abs(z-c.z)<c.d*.5+radius&&next+1.58>c.y-c.h*.5&&next+.20<c.y+c.h*.5))return false;
+ if(walls.some(c=>blocksStep(c,x,z,next)))return false;
  position.x=x;position.z=z;level=next;return true
 }
 function move(f,s,distance){const len=Math.max(1,Math.hypot(f,s));distance/=len;const dx=(s*Math.cos(yaw)-f*Math.sin(yaw))*distance,dz=(-f*Math.cos(yaw)-s*Math.sin(yaw))*distance;
@@ -2713,13 +2699,50 @@ function lighting(){
  const sun=new T.DirectionalLight(0xffefd8,2.10);sun.position.set(-13.5,19,19);sun.target.position.set(1,1,-1);sun.castShadow=true;Object.assign(sun.shadow.camera,{left:-24,right:24,top:22,bottom:-22,near:.1,far:82});sun.shadow.mapSize.set(3072,3072);sun.shadow.normalBias=.018;sun.shadow.bias=-.00010;scene.add(sun,sun.target);
  const key=new T.SpotLight(0xffe8d5,130,24,Math.PI*.33,.63,2);key.position.set(-4.3,5,3.3);key.target.position.set(4.0,.45,-2.6);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0004;key.shadow.normalBias=.014;scene.add(key,key.target);scene.traverse(o=>{if(o.isPointLight){o.color.set(0xffefdd);o.intensity*=.66}});
 }
-const kitchenLeaves=[];
-function positionKitchenDoors(){
- if(!kitchenLeaves.length)return;
- const [side,depth]=yardOffset('kitchen');
- const distance=Math.hypot(position.x-(10.95-depth),position.z-(-2.55+side));
- const t=level>2.5?0:Math.min(1,Math.max(0,(2.1-distance)/1.1));
- for(const {hinge,side} of kitchenLeaves)hinge.rotation.y=side*t*t*(3-2*t)*Math.PI/2;
+function setDoorPose(door,open){
+ const bounds=new T.Box3();
+ for(const leaf of door.leaves){
+   leaf.pivot.rotation.y=open?leaf.angle:0;
+   leaf.pivot.updateWorldMatrix(true,false);
+   const half=leaf.width/2,depth=(leaf.depth+.04)/2;
+   bounds.min.set(leaf.center-half,0,-depth);
+   bounds.max.set(leaf.center+half,leaf.height,depth);
+   bounds.applyMatrix4(leaf.pivot.matrixWorld);
+   const {min,max}=bounds;
+   Object.assign(leaf.wall,{x:(min.x+max.x)/2,y:(min.y+max.y)/2,z:(min.z+max.z)/2,
+     w:max.x-min.x,h:max.y-min.y,d:max.z-min.z});
+ }
+ door.open=open;
+}
+function prepareDoors(){
+ for(const door of doors){
+   door.position=door.root.getWorldPosition(new T.Vector3());
+   setDoorPose(door,door.open);
+   for(const leaf of door.leaves)walls.push(leaf.wall);
+ }
+}
+function doorInReach(){
+ let nearest=null,distance=Infinity;
+ for(const door of doors){
+   const p=door.position;
+   if(Math.abs(p.y-level)>.78)continue;
+   const d=Math.hypot(p.x-position.x,p.z-position.z);
+   if(d<=door.width/2+1.25&&d<distance){
+     nearest=door;distance=d;
+   }
+ }
+ return nearest;
+}
+function toggleDoor(){
+ const door=doorInReach();
+ if(!door)return;
+ setDoorPose(door,!door.open);
+ if(door.leaves.some(({wall})=>blocksStep(wall,position.x,position.z,level))){
+   setDoorPose(door,!door.open);
+   $('hint').textContent='退开一步再开关门';
+   return;
+ }
+ forceRender=true;renderer.shadowMap.needsUpdate=true;syncCamera();
 }
 function attachYard(){const start=scene.children.length,mark=walls.length;buildYard();buildLayoutWalls();const children=scene.children.slice(start),g=new T.Group();for(const m of children)g.add(m);g.rotation.y=-Math.PI/2;g.position.z=-1;scene.add(g);
  for(const c of walls.slice(mark)){const x=c.x,d=c.d;c.x=-c.z;c.z=x-1;c.d=c.w;c.w=d}}
@@ -2752,8 +2775,8 @@ function walkingSpeed(){
 // Facing into the yard, the alley runs along world +X, beyond the shed wall to the right (+Z).
 const girlsBaseSize=[8.05,7.35];
 const girlsLane={start:10.9,end:25.75,left:7.46,right:10.75,crossStart:16.6,crossEnd:21.4};
-function girlsToYard(u,v){return [1+girlsLane.right+v-girlsLive.far,-girlsWorldOriginX-u]}
-function yardToGirls(u,v){return [-v-girlsWorldOriginX,u-1-girlsLane.right+girlsLive.far]}
+function girlsToYard(u,v){return [girlsYardZOffset+u,v-girlsYardXOffset]}
+function yardToGirls(u,v){return [u-girlsYardZOffset,v+girlsYardXOffset]}
 function girlsToWorld(u,v){const [x,z]=girlsToYard(u,v);return [-z,x-1]}
 function placeGirlsWing(build){
   const start=scene.children.length,mark=walls.length;
@@ -2761,10 +2784,9 @@ function placeGirlsWing(build){
   const group=new T.Group();
   for(const item of scene.children.slice(start))group.add(item);
   const [x,z]=girlsToYard(0,0);
-  group.position.set(x,0,z);group.rotation.y=Math.PI/2;scene.add(group);
+  group.position.set(x,0,z);scene.add(group);
   for(const wall of walls.slice(mark)){
     [wall.x,wall.z]=girlsToYard(wall.x,wall.z);
-    [wall.w,wall.d]=[wall.d,wall.w];
   }
 }
 function girlsOutline(w=layoutData.rooms?.girls?.[0]??girlsBaseSize[0],d=layoutData.rooms?.girls?.[1]??girlsBaseSize[1]){
@@ -2848,8 +2870,9 @@ function readLayout(data){
 }
 const layoutData=readLayout(JSON.parse(document.getElementById('yard-layout').textContent));
 const girlsLive=girlsOutline(),girlsLiveParts=girlsWallParts(girlsLive);
-// Keep the entrance opposite the men's room as the bedroom width changes.
-const girlsWorldOriginX=18.97-(girlsLive.side+girlsLive.w*1.30/girlsBaseSize[0]);
+// Keep the clockwise orientation and anchor the room beside the lane entrance.
+const girlsYardZOffset=1+girlsLane.right+(girlsLive.d-girlsLive.side-girlsLive.outer)/2;
+const girlsYardXOffset=girlsLane.start+.55+girlsLive.near-girlsLive.d/2;
 function inGirlsRoom(x,z){
   const g=girlsLive,[u,v]=yardToGirls(z+1,-x);
   return v>=g.far&&v<=g.near&&u>=(v<g.jog?g.side:g.bed)&&u<=g.outer;
@@ -2867,7 +2890,7 @@ const roomPlans={
 };
 // Openings use offsets from the centre of the wall along its length.
 const standardOpenings={
-  east:[[5.62,1.8,0,2.72],[-(girlsLane.crossStart+girlsLane.crossEnd)/2-yardParts.east[2],girlsLane.crossEnd-girlsLane.crossStart,0,wallHeights.east]],
+  east:[[5.62,1.8,0,2.72],[-(10.8+girlsLane.crossEnd)/2-yardParts.east[2],girlsLane.crossEnd-10.8,0,wallHeights.east]],
   kitchen:[[.25,1.48,0,2.32],[2.08,1.37,1.23,1.39],[-2.05,1.37,1.23,1.39]],
   men:[[-.29,1.68,0,2.32],[2.30,1.37,1.23,1.39],[-1.67,1.0,1.23,1.39]],
   women:[[.05,1.43,1.10,1.44]],girlsBedWall:[[-.995,1.53,1.28,1.47],[.705,1.53,1.28,1.47]],
@@ -2904,9 +2927,9 @@ function boundarySpans(id,axis,x,z,c,width,g){
   const a=c-width/2,b=c+width/2;
   if(id!=='east')return [[a,b]];
   const [u,v]=yardToGirls(x,z),along=axis==='x';
-  if(along&&(u<g.side||u>g.outer)||!along&&(v<g.far||v>g.near))return [[a,b]];
-  const lo=along?g.far-v:u-g.outer;
-  const hi=along?(u<g.bed?g.jog:g.near)-v:u-(v<g.jog?g.side:g.bed);
+  if(along&&(v<g.far||v>g.near)||!along&&(u<g.side||u>g.outer))return [[a,b]];
+  const lo=along?(v<g.jog?g.side:g.bed)-u:g.far-v;
+  const hi=along?g.outer-u:(u<g.bed?g.jog:g.near)-v;
   return [[a,Math.min(b,lo)],[Math.max(a,hi),b]].filter(([from,to])=>to>from);
 }
 function isWallWindow(id,bottom){return bottom>0&&!(id==='hall'&&Math.abs(bottom-3.4)<.001)}
@@ -2933,6 +2956,11 @@ function buildLayoutWalls(){
     for(const [c,w,b,h] of v.openings){
       for(const side of [-1,1])block(c+side*(w/2+.025),b+h/2,.05,h,v.thick+.04,'timber',false);
       block(c,b+h,w+.1,.07,v.thick+.06,'timber',false);
+      if(!isWallWindow(id,b)&&w>=.5&&w<=3.35&&h>=1.58){
+        const along=v.axis==='x';
+        swingDoor(x+(along?c:0),b,z+(along?0:c),w-.05,h-.04,
+          {name:yardParts[id][0],angle:along?0:Math.PI/2,open:id!=='east'});
+      }
       if(isWallWindow(id,b)){
         block(c,b,w+.1,.08,v.thick+.06,'oak',false);
         for(let i=1,n=Math.ceil(w/.32);i<n;i++)block(c-w/2+i*w/n,b+h/2,.032,h,.04,'timber',false);
@@ -2971,6 +2999,7 @@ function controls(){
  $('place').onclick=()=>{$('menu').hidden=!$('menu').hidden;$('place').setAttribute('aria-expanded',String(!$('menu').hidden));$('helpText').hidden=true};
  $('help').onclick=()=>{$('helpText').hidden=!$('helpText').hidden;$('help').setAttribute('aria-expanded',String(!$('helpText').hidden));$('menu').hidden=true};
 
+ $('doorAction').onclick=toggleDoor;
  const moves=new Set(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','ShiftLeft','ShiftRight']);
  function movementCode(e){
    if(moves.has(e.code))return e.code;
@@ -2978,6 +3007,7 @@ function controls(){
    if(/^[wasd]$/i.test(e.key))return 'Key'+e.key.toUpperCase();
  }
  addEventListener('keydown',e=>{const code=movementCode(e);if(code){e.preventDefault();keys.add(code)}if(!e.repeat&&e.code==='KeyH')for(const id of ['shade','dock','help','joy','comfort'])$(id).classList.toggle('off');
+ if(!e.repeat&&e.code==='KeyE'&&!e.ctrlKey&&!e.metaKey&&!e.altKey)toggleDoor();
  if(e.key==='Escape'){$('menu').hidden=$('helpText').hidden=true;$('place').setAttribute('aria-expanded','false');$('help').setAttribute('aria-expanded','false')}});
  addEventListener('keyup',e=>keys.delete(movementCode(e)));addEventListener('blur',()=>{keys.clear();stickX=stickY=0});
  let look=null;canvas.onpointerdown=e=>{if(look||e.button!==0)return;$('menu').hidden=$('helpText').hidden=true;canvas.setPointerCapture(e.pointerId);look={id:e.pointerId,x:e.clientX,y:e.clientY}};
@@ -3001,7 +3031,7 @@ let prev=0;function frame(t){
  requestAnimationFrame(frame)
 }
 async function start(){
- await loadMaps();buildFacade();buildInterior();attachYard();buildChamber();buildGuestGallery();buildGuestRoom();buildEntryFlights();bakeSets();lighting();controls();prepareOptics();jump(0);
+ await loadMaps();buildFacade();buildInterior();attachYard();buildChamber();buildGuestGallery();buildGuestRoom();buildEntryFlights();prepareDoors();bakeSets();lighting();controls();prepareOptics();jump(0);
  renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;renderWorld();
  sceneReady=true;document.body.classList.add('ready');requestAnimationFrame(frame)
 }
