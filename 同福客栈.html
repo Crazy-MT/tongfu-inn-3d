@@ -4,14 +4,14 @@
 :root{color-scheme:dark;--paper:#f1e5cb;--muted:#dfd1b5;--serif:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif}*{box-sizing:border-box}html,body{margin:0;height:100%;background:#29231f;color:var(--paper);overflow:hidden;font:14px system-ui,sans-serif}#view{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none;cursor:grab}#view:active{cursor:grabbing}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2px solid #ffe6a8;outline-offset:3px}#dock{z-index:2;position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:max(24px,env(safe-area-inset-left));display:flex;align-items:center;gap:12px;max-width:calc(100vw - 48px)}#place,#menu,#helpText,#help{background:rgba(31,27,23,.91);border:1px solid #d6c09566;box-shadow:0 4px 20px #100b0724}#place{padding:9px 13px;display:flex;align-items:center;gap:12px;border-radius:5px;text-align:left}#place small{font:11px var(--serif);color:#dbba83;display:block;margin-bottom:2px;letter-spacing:.16em}#location{font:600 17px var(--serif);letter-spacing:.08em}.caret{font-size:12px;color:#d5b983}#menu{position:absolute;bottom:calc(100% + 8px);left:0;width:min(340px,calc(100vw - 35px));max-height:calc(100dvh - 100px);overflow:auto;overscroll-behavior:contain;padding:5px;border-radius:5px}#menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr}#menu button{display:block;width:100%;border:0;background:none;text-align:left;padding:10px 12px;font:16px var(--serif)}#menu button:hover,#menu button:focus{background:#5b4938}#hint{color:#fff3db;font-size:12px;line-height:1.65;text-shadow:0 1px 5px #000,0 1px 3px #000}#help{position:absolute;right:22px;bottom:25px;border-radius:50%;width:34px;height:34px;font-family:Georgia,serif;font-size:20px}#helpText{position:absolute;bottom:70px;right:20px;line-height:1.8;max-width:270px;padding:14px 18px;border-radius:5px}#helpText p{margin:0 0 6px}#helpText a{color:#eec48c}#shade{pointer-events:none;position:absolute;inset:0;background:linear-gradient(0deg,#18110c72,transparent 16%)}#joy{position:absolute;bottom:86px;left:28px;background:#251e184f;border:1px solid #fff7;border-radius:50%;width:94px;height:94px;touch-action:none;display:none}#thumb{position:absolute;width:37px;height:37px;left:27.5px;top:27.5px;border-radius:50%;background:#fff4da88;border:1px solid #fff8;pointer-events:none}.off{display:none!important}#loading{position:absolute;inset:0;display:grid;place-items:center;background:#302921;color:#f2dfbd;font:20px var(--serif);z-index:5}body.ready #loading{display:none}@media(pointer:coarse){#joy{display:block}#hint{font-size:11px}#help{bottom:22px}#dock{left:16px;bottom:16px}}@media(max-width:540px){#hint{max-width:112px}}
 
 #tourLinks{position:absolute;z-index:2;top:max(14px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));display:flex;gap:8px}
-#tourLinks a,#comfort{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 13px;border-radius:22px;border:1px solid #dfc99b88;background:#231e19ed;color:var(--paper)}
+#tourLinks a,#comfort,#dayNight{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 13px;border-radius:22px;border:1px solid #dfc99b88;background:#231e19ed;color:var(--paper)}
 #comfort.off + a{display:none}
 #doorAction{min-height:44px;padding:0 12px;border-radius:6px;border:1px solid #dfc99b88;background:#231e19ed;white-space:nowrap}
 #comfort::before{content:"";width:22px;height:12px;border-radius:8px;border:1px solid #b8aa93;background:radial-gradient(circle at 6px center,#e6ddcd 4px,transparent 5px)}
 #comfort[aria-pressed="true"]::before{background:radial-gradient(circle at 16px center,#30251a 4px,transparent 5px),#e6c78c}
 #comfortFrame{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse closest-side,transparent 53%,rgba(25,21,18,.12) 85%,rgba(25,21,18,.48) 140%)}
 #comfortFrame::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:#fff5dd;border:1px solid #443a30}
-</style><script id="yard-layout" type="application/json">{"version":3,"positions":{"west":[-8,-15.54],"east":[8,-15.52],"rear":[0,-22.98],"kitchen":[-1.55,-11.2],"hall":[0,-7.99],"kReturn":[-2.545,-14.4],"men":[-1.55,-18.68],"partition":[-5.77,-14.4],"shed":[5.13,-10.15],"bench":[5.85,-10.95],"mill":[4.65,-12.5],"well":[0.65,-13.50],"rearTable":[1.28,-22.31],"laundry":[-0.155,-21.87]}}</script></head><body><canvas id="view" tabindex="0" aria-label="同福客栈三维漫游"></canvas><div id="shade"></div><div id="comfortFrame" aria-hidden="true" hidden></div><div id="tourLinks"><button type="button" id="comfort" aria-pressed="true" title="固定视点、柔和边缘、慢速行走和转向">舒适模式</button><a href="https://github.com/Crazy-MT/tongfu-inn-3d" target="_blank" rel="noopener noreferrer" title="查看同福客栈 GitHub 仓库">@Crazy-MT</a></div><div id="dock"><button id="place" aria-expanded="false" aria-controls="menu" title="切换观景位置"><span><small>同福客栈</small><span id="location">客栈门前</span></span><span class="caret">▴</span></button><button type="button" id="doorAction" hidden></button><span id="hint" aria-live="polite"></span><nav id="menu" aria-label="切换观景位置" hidden></nav></div><button id="help" aria-label="查看漫游说明" aria-expanded="false">?</button><aside id="helpText" hidden><p>拖动画面环顾四周。使用 WASD 或方向键行走，关闭舒适模式后，按住 Shift 可快走。触屏使用左侧摇杆移动。靠近门后，按 E 或点击「开门」「关门」。</p><p>右上角可切换舒适模式。开启后，画面中央有固定参照点，边缘柔和变暗，行走和转头都会放慢。想少走动，可直接点左下角地名切换位置。</p><p>面对正门左转，走到正前方的告示墙再右转进巷。进入正门后下两级石阶到大堂；右侧的侧门直通后院。堂内面对关公供位，左侧花帘通厨房，右侧蓝帘通后院。</p><p>上楼后，正对楼梯的是掌柜卧室。右转沿回廊走，从临院的门出去，沿木廊转弯即可进入二楼客房。</p><p>从大堂入院后，沿粮棚旁的小巷可到小郭和小贝的房门。左下角可选「从小院看右巷」或「小郭房门口」，按 H 可隐藏界面。</p><a href="https://tv.cctv.com/2014/07/27/VIDE1406399770522952.shtml" target="_blank" rel="noopener">央视网 ·《武林外传》第一集 ↗</a></aside><div id="joy" aria-label="移动摇杆"><div id="thumb"></div></div><div id="loading" role="status">正在打开同福客栈…</div>
+</style><script id="yard-layout" type="application/json">{"version":3,"positions":{"west":[-8,-15.54],"east":[8,-15.52],"rear":[0,-22.98],"kitchen":[-1.55,-11.2],"hall":[0,-7.99],"kReturn":[-2.545,-14.4],"men":[-1.55,-18.68],"partition":[-5.77,-14.4],"shed":[5.13,-10.15],"bench":[5.85,-10.95],"mill":[4.65,-12.5],"well":[0.65,-13.50],"rearTable":[1.28,-22.31],"laundry":[-0.155,-21.87]}}</script></head><body><canvas id="view" tabindex="0" aria-label="同福客栈三维漫游"></canvas><div id="shade"></div><div id="comfortFrame" aria-hidden="true" hidden></div><div id="tourLinks"><button type="button" id="comfort" aria-pressed="true" title="固定视点、柔和边缘、慢速行走和转向">舒适模式</button><a href="https://github.com/Crazy-MT/tongfu-inn-3d" target="_blank" rel="noopener noreferrer" title="查看同福客栈 GitHub 仓库">@Crazy-MT</a><button type="button" id="dayNight" aria-pressed="false">夜间模式</button></div><div id="dock"><button id="place" aria-expanded="false" aria-controls="menu" title="切换观景位置"><span><small>同福客栈</small><span id="location">客栈门前</span></span><span class="caret">▴</span></button><button type="button" id="doorAction" hidden></button><span id="hint" aria-live="polite"></span><nav id="menu" aria-label="切换观景位置" hidden></nav></div><button id="help" aria-label="查看漫游说明" aria-expanded="false">?</button><aside id="helpText" hidden><p>拖动画面环顾四周。使用 WASD 或方向键行走，关闭舒适模式后，按住 Shift 可快走。触屏使用左侧摇杆移动。靠近门后，按 E 或点击「开门」「关门」。</p><p>右上角可切换白天和黑夜，也可切换舒适模式。开启后，画面中央有固定参照点，边缘柔和变暗，行走和转头都会放慢。想少走动，可直接点左下角地名切换位置。</p><p>面对正门左转，走到正前方的告示墙再右转进巷。进入正门后下两级石阶到大堂；右侧的侧门直通后院。堂内面对关公供位，左侧花帘通厨房，右侧蓝帘通后院。</p><p>上楼后，正对楼梯的是掌柜卧室。右转沿回廊走，从临院的门出去，沿木廊转弯即可进入二楼客房。</p><p>从大堂入院后，沿粮棚旁的小巷可到小郭和小贝的房门。左下角可选「从小院看右巷」或「小郭房门口」，按 H 可隐藏界面。</p><a href="https://tv.cctv.com/2014/07/27/VIDE1406399770522952.shtml" target="_blank" rel="noopener">央视网 ·《武林外传》第一集 ↗</a></aside><div id="joy" aria-label="移动摇杆"><div id="thumb"></div></div><div id="loading" role="status">正在打开同福客栈…</div>
 
 <script>
 console.warn('Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation'),
@@ -517,6 +517,18 @@ function buildFacade() {
   // All buildings and objects below belong to the lower public street. The transforms are
   // applied to both models and collision solids after all street props have been created.
   const streetObjectStart=scene.children.length,streetColliderStart=walls.length;
+  // The alley gate spans the gap from the courtyard gatepost to the bedroom wall.
+  const alleyGateX=11.16-yardOffset('east')[1],alleyGateNear=7.21+yardOffset('east')[0];
+  const [,alleyGateFar]=girlsToWorld(girlsLive.bed,girlsLive.near);
+  const alleyGateZ=(alleyGateNear+alleyGateFar)/2,alleyGateSpan=alleyGateFar-alleyGateNear;
+  for(const z of [alleyGateNear,alleyGateFar]){
+    solid(alleyGateX,1.46,z,.32,2.92,.30,'timber');
+    box(alleyGateX,.23,z,.38,.46,.34,'stone');
+  }
+  box(alleyGateX,2.92,alleyGateZ,.38,.20,alleyGateSpan+.37,'darkwood');
+  box(alleyGateX,3.07,alleyGateZ,.64,.16,alleyGateSpan+.55,'tile');
+  swingDoor(alleyGateX,.05,alleyGateZ,alleyGateSpan-.30,2.76,
+    {name:'后院巷口大门',angle:Math.PI/2,direction:-1,depth:.12});
   // The storehouse opposite the inn has its own sign and a recessed door under a narrow gallery.
   plainShop(-16.04,-1.50,8.05,14.45,3.20,1);
   plainShop(-25.72,1.32,10.16,8.73,3.07,1);
@@ -1668,21 +1680,20 @@ function buildYard(){
     bench(-.24,-22.32,2.23,.63,.82);
     for(let i=0;i<5;i++){const x=-.91+(i%3)*.38,z=-22.37+(i%2)*.17;ell(x,1+(i>3?.13:0),z,.17,.14,.16,i%3?'#a87541':'#93835c');cyl(x,1.12+(i>3?.13:0),z,.024,.033,.08,'#706840',7)}
   });
-  // Straw beside the rear courtyard wall.
-  {
-    const [x,z,w,h]=[3.56,-22.63,1.46,1.95];
-    const stack=vessel(x,0,z,[[w*.51,0],[w*.53,h*.28],[w*.42,h*.64],[w*.16,h*.94],[.035,h]],reed,19);
+  // Straw at the courtyard wall and farther along the alley.
+  for(const [x,z,w,h,y] of [[3.56,-22.63,1.46,1.95,0],[10.2,-21.4,1.35,1.65,streetGrade]]){
+    const stack=vessel(x,y,z,[[w*.51,0],[w*.53,h*.28],[w*.42,h*.64],[w*.16,h*.94],[.035,h]],reed,19);
     stack.scale.z=.52;
     const strands=[];
     for(let i=0;i<800;i++){
       const a=random()*Math.PI*2,t=random()*.95,down=.075+random()*.19;
       const radius=w*(t<.28?.53:t<.64?.53-(t-.28)*.31:t<.94?.42-(t-.64)*.87:.16-(t-.94)*2.2);
       const bx=x+Math.cos(a)*(radius+.011),bz=z+Math.sin(a)*(radius+.011)*.52;
-      strands.push(bx,h*t,bz,bx+Math.cos(a)*down*.38,h*t-down,bz+Math.sin(a)*down*.24);
+      strands.push(bx,y+h*t,bz,bx+Math.cos(a)*down*.38,y+h*t-down,bz+Math.sin(a)*down*.24);
     }
     const straw=new THREE.BufferGeometry();straw.setAttribute('position',new THREE.Float32BufferAttribute(strands,3));
     scene.add(new THREE.LineSegments(straw,new THREE.LineBasicMaterial({color:'#ab9060'})));
-    collider(x,h*.43,z,w*.88,h*.86,w*.45);
+    collider(x,y+h*.43,z,w*.88,h*.86,w*.45);
   }
   for(let i=0;i<20;i++){const x=-1.18+i%7*.15,y=.1+Math.floor(i/7)*.119;beam(x,y,-22.03,x+.05,y+.026*Math.sin(i),-22.67,.12,.12,plank)}
   // Behind the work area, the hanging brown and ochre laundry appears in the first episode.
@@ -2695,9 +2706,27 @@ function advance(x,z){
 function move(f,s,distance){const len=Math.max(1,Math.hypot(f,s));distance/=len;const dx=(s*Math.cos(yaw)-f*Math.sin(yaw))*distance,dz=(-f*Math.cos(yaw)-s*Math.sin(yaw))*distance;
  const n=Math.max(1,Math.ceil(Math.max(Math.abs(dx),Math.abs(dz))/.055));for(let i=0;i<n;i++){advance(position.x+dx/n,position.z);advance(position.x,position.z+dz/n)}}
 function lighting(){
- scene.add(new T.HemisphereLight(0xe4edff,0xa79b89,.92));
+ const ambient=new T.HemisphereLight(0xe4edff,0xa79b89,.92);scene.add(ambient);
  const sun=new T.DirectionalLight(0xffefd8,2.10);sun.position.set(-13.5,19,19);sun.target.position.set(1,1,-1);sun.castShadow=true;Object.assign(sun.shadow.camera,{left:-24,right:24,top:22,bottom:-22,near:.1,far:82});sun.shadow.mapSize.set(3072,3072);sun.shadow.normalBias=.018;sun.shadow.bias=-.00010;scene.add(sun,sun.target);
  const key=new T.SpotLight(0xffe8d5,130,24,Math.PI*.33,.63,2);key.position.set(-4.3,5,3.3);key.target.position.set(4.0,.45,-2.6);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0004;key.shadow.normalBias=.014;scene.add(key,key.target);scene.traverse(o=>{if(o.isPointLight){o.color.set(0xffefdd);o.intensity*=.66}});
+ const lanternLights=[[-3.72,3.2,7.31,18],[3.72,3.2,7.31,18],
+   [9.90,2.55,7.88,13],[0,2.75,yihongPorchZ-.45,20]].map(([x,y,z,power])=>{
+   const light=new T.PointLight(0xffbe79,0,9);
+   light.position.set(x,y,z);scene.add(light);
+   return {light,power};
+ });
+ return night=>{
+   scene.backgroundIntensity=night?.075:.84;
+   scene.fog.color.set(night?0x20283e:0xc2b5a1);
+   ambient.color.set(night?0x9eb9ff:0xe4edff);
+   ambient.groundColor.set(night?0x5c6485:0xa79b89);
+   ambient.intensity=night?.43:.92;
+   sun.color.set(night?0xa8c2ff:0xffefd8);
+   sun.intensity=night?.34:2.10;
+   key.intensity=night?100:130;
+   for(const {light,power} of lanternLights)light.intensity=night?power:0;
+   renderer.shadowMap.needsUpdate=true;forceRender=true;
+ };
 }
 function setDoorPose(door,open){
  const bounds=new T.Box3();
@@ -2987,7 +3016,13 @@ function placeYardPart(id,build,worldSpace=false){
   for(const item of scene.children.slice(first)){item.position.x+=dx;item.position.z+=dz}
   for(const wall of walls.slice(mark)){wall.x+=dx;wall.z+=dz}
 }
-function controls(){
+function controls(setNight){
+ const dayNight=$('dayNight');
+ dayNight.onclick=()=>{
+   const night=dayNight.getAttribute('aria-pressed')!=='true';
+   setNight(night);
+   dayNight.setAttribute('aria-pressed',String(night));
+ };
  const preference='tongfu-inn.comfort';
  try{comfortMode=localStorage.getItem(preference)!=='off'}catch{}
  setComfortMode(comfortMode);
@@ -3006,7 +3041,7 @@ function controls(){
    if(moves.has(e.key))return e.key;
    if(/^[wasd]$/i.test(e.key))return 'Key'+e.key.toUpperCase();
  }
- addEventListener('keydown',e=>{const code=movementCode(e);if(code){e.preventDefault();keys.add(code)}if(!e.repeat&&e.code==='KeyH')for(const id of ['shade','dock','help','joy','comfort'])$(id).classList.toggle('off');
+ addEventListener('keydown',e=>{const code=movementCode(e);if(code){e.preventDefault();keys.add(code)}if(!e.repeat&&e.code==='KeyH')for(const id of ['shade','dock','help','joy','comfort','dayNight'])$(id).classList.toggle('off');
  if(!e.repeat&&e.code==='KeyE'&&!e.ctrlKey&&!e.metaKey&&!e.altKey)toggleDoor();
  if(e.key==='Escape'){$('menu').hidden=$('helpText').hidden=true;$('place').setAttribute('aria-expanded','false');$('help').setAttribute('aria-expanded','false')}});
  addEventListener('keyup',e=>keys.delete(movementCode(e)));addEventListener('blur',()=>{keys.clear();stickX=stickY=0});
@@ -3031,7 +3066,7 @@ let prev=0;function frame(t){
  requestAnimationFrame(frame)
 }
 async function start(){
- await loadMaps();buildFacade();buildInterior();attachYard();buildChamber();buildGuestGallery();buildGuestRoom();buildEntryFlights();prepareDoors();bakeSets();lighting();controls();prepareOptics();jump(0);
+ await loadMaps();buildFacade();buildInterior();attachYard();buildChamber();buildGuestGallery();buildGuestRoom();buildEntryFlights();prepareDoors();bakeSets();controls(lighting());prepareOptics();jump(0);
  renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;renderWorld();
  sceneReady=true;document.body.classList.add('ready');requestAnimationFrame(frame)
 }
