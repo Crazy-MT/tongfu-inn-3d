@@ -3038,5 +3038,21 @@ async function start(){
 start().catch(e=>{console.error(e);$('loading').textContent='场景加载失败：'+e.message});
 
 </script>
+<script>
+{
+  const analyticsTokens = new Map([
+    ['crazy-mt.github.io', 'dd456b62348e4e68a8b897dbb17a5070'],
+    ['aimtmtmt-tongfu-inn-3d.ms.show', 'd9cfc8c7b1354c0a8ac22f35f2f2a3ba']
+  ]);
+  const token = analyticsTokens.get(location.hostname);
+  if (token) {
+    const beacon = document.createElement('script');
+    beacon.type = 'module';
+    beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    beacon.setAttribute('data-cf-beacon', JSON.stringify({ token }));
+    document.body.append(beacon);
+  }
+}
+</script>
 </body></html>
 <!-- ModelScope deployment verification 1 -->
