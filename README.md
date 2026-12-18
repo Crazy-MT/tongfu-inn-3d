@@ -1,6 +1,6 @@
 # 同福客栈 ·《武林外传》3D 漫游
 
-**魔搭国内漫游**　[进入同福客栈 · Three.js 轻量版](https://aimtmtmt-tongfu-inn-3d.ms.show/index.html)　｜　[进入同福客栈 · Blender 版](https://aimtmtmt-tongfu-inn-3d.ms.show/blender.html)
+**Netlify 在线漫游**　[进入同福客栈 · Three.js 轻量版](https://tongfu-inn-3d.netlify.app/)　｜　[进入同福客栈 · Blender 版](https://tongfu-inn-3d.netlify.app/blender/)
 
 **Vercel 在线漫游**　[进入同福客栈 · Three.js 轻量版](https://tongfu-inn-3d.vercel.app/)　｜　[进入同福客栈 · Blender 版](https://tongfu-inn-3d.vercel.app/blender/)
 
