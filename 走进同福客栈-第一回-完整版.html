@@ -113,13 +113,18 @@ body.gallery #ui,body.gallery #caption{display:none}
  .scroll small{font-size:12px}
 }
 @media(max-height:580px){.picker>div{display:none}.picker{bottom:8px}.scroll{top:23%}.scroll strong{font-size:26px}.scroll small{font-size:11px}#models{bottom:calc(var(--foot) + 56px)}}
-.episodes{width:fit-content;max-width:calc(100% - 2 * var(--edge));display:flex;align-items:center;gap:8px;position:fixed;left:var(--edge);top:calc(max(env(safe-area-inset-top),clamp(16px,4vh,46px)) + clamp(27px,3vw,45px) + 44px);right:var(--edge)}
+.support{display:flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:1px solid #ffd08a75;border-radius:18px;background:#211814e8;color:var(--gold);font-size:14px;text-decoration:none}
+.support:is(:hover,:focus-visible){border-color:var(--gold);text-decoration:underline}
+.support b{color:var(--paper)}
+.episodes{width:fit-content;max-width:calc(100% - 2 * var(--edge));display:flex;align-items:center;gap:8px;left:var(--edge)}
+.episodes,.support{position:fixed;top:calc(max(env(safe-area-inset-top),clamp(16px,4vh,46px)) + clamp(27px,3vw,45px) + 44px);right:max(var(--edge),env(safe-area-inset-right))}
+@media(max-width:600px){.support{margin-top:44px;font-size:13px}}
 .episodes nav{gap:0;background:#211814e8;border:1px solid #ffd08a75;border-radius:10px;white-space:nowrap;font-size:14px}
 .episodes :is(a,span){padding:0 10px;line-height:34px;border-radius:9px;color:var(--paper);text-decoration:none}
 .episodes span{background:#973727}
 .episodes a:is(:hover,:focus-visible){color:var(--gold);text-decoration:underline}
 #chapter{min-width:0;height:36px;max-width:50vw;border:1px solid #ffd08a75;border-radius:10px;background:#211814da;color:#ffedca;font:14px sans-serif;padding:0 10px;cursor:pointer}
- @media(max-width:720px),(max-height:490px){.episodes{top:calc(max(16px,env(safe-area-inset-top)) + 54px)}.episodes :is(a,span){padding:0 7px;font-size:12px}#chapter{height:36px;font-size:12px}header p{display:none}}
+ @media(max-width:720px),(max-height:490px){.episodes,.support{top:calc(max(clamp(16px,4vh,46px),env(safe-area-inset-top)) + 54px)}.episodes :is(a,span){padding:0 7px;font-size:12px}#chapter{height:36px;font-size:12px}header p{display:none}}
  body.gallery #guide{display:none}
  body.gallery .picker>div{display:block}
  #guide{width:max-content;max-width:96vw;left:50%;transform:translateX(-50%);bottom:calc(var(--foot) + 58px);padding:4px 10px;border-radius:10px;background:#100d11a8}
@@ -149,6 +154,7 @@ body.gallery #ui,body.gallery #caption{display:none}
       <button id="screen" title="切换全屏" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
     </nav>
   </header>
+  <a class="support" href="https://github.com/Crazy-MT/tongfu-inn-3d" target="_blank" rel="noopener noreferrer" aria-label="支持一下 GitHub（新标签页打开同福客栈仓库）">支持一下 <b>GitHub</b></a>
   <div class="episodes"><nav aria-label="回目目录"><span aria-current="page">第一回</span><a href="走进同福客栈-第二回-完整版.html">第二回</a><a href="走进同福客栈-第三回-完整版.html">第三回</a></nav><select id="chapter" aria-label="章节跳转"></select></div>
   <div id="guide">
     <span class="desktop"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动　·　拖动环顾　·　<kbd>C</kbd> 换机位　·　<kbd>空格</kbd> 播放或暂停</span>
