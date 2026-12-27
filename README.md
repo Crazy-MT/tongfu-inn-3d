@@ -1,18 +1,59 @@
-# 走进同福客栈 ·《武林外传》互动手办篇
+# 走进同福客栈
 
-点击下表进入任意一回。左上角可切换回目，旁边的章节菜单可跳到本回的不同场景。点击「看手办」可以旋转查看人物。
+走进《武林外传》前三回的 3D 手办剧场。你可以听着原声跟着镜头看戏，也可以在掌柜的开会时绕到长桌另一边，看看伙计们都坐在哪儿。
+
+**[从第一回开始](https://tongfu-inn-3d.netlify.app/)**　·　[操作指南](#操作指南)　·　[离线观看](#离线观看)　·　[制作手记](#制作手记)
 
 | 回目 | Netlify | Vercel | GitHub Pages |
-| --- | --- | --- | --- |
-| 第一回 · 郭女侠怒砸同福店　佟掌柜妙点迷路人 | [第一回](https://tongfu-inn-3d.netlify.app/) | [第一回](https://tongfu-inn-3d.vercel.app/) | [第一回](https://crazy-mt.github.io/tongfu-inn-3d/) |
-| 第二回 · 掌柜的慰问装病者　跑堂人收拾寻衅女 | [第二回](https://tongfu-inn-3d.netlify.app/episode-2/) | [第二回](https://tongfu-inn-3d.vercel.app/episode-2/) | [第二回](https://crazy-mt.github.io/tongfu-inn-3d/episode-2/) |
-| 第三回 · 众伙计沦为小跟班　莫小贝建起八大派 | [第三回](https://tongfu-inn-3d.netlify.app/episode-3/) | [第三回](https://tongfu-inn-3d.vercel.app/episode-3/) | [第三回](https://crazy-mt.github.io/tongfu-inn-3d/episode-3/) |
+| :--- | :---: | :---: | :---: |
+| **第一回**<br>郭女侠怒砸同福店　佟掌柜妙点迷路人 | [观看第一回](https://tongfu-inn-3d.netlify.app/) | [观看第一回](https://tongfu-inn-3d.vercel.app/) | [观看第一回](https://crazy-mt.github.io/tongfu-inn-3d/) |
+| **第二回**<br>掌柜的慰问装病者　跑堂人收拾寻衅女 | [观看第二回](https://tongfu-inn-3d.netlify.app/episode-2/) | [观看第二回](https://tongfu-inn-3d.vercel.app/episode-2/) | [观看第二回](https://crazy-mt.github.io/tongfu-inn-3d/episode-2/) |
+| **第三回**<br>众伙计沦为小跟班　莫小贝建起八大派 | [观看第三回](https://tongfu-inn-3d.netlify.app/episode-3/) | [观看第三回](https://tongfu-inn-3d.vercel.app/episode-3/) | [观看第三回](https://crazy-mt.github.io/tongfu-inn-3d/episode-3/) |
 
-每回约 39–43 MiB，首次加载需要一点时间。离线观看可将[三回完整文件](https://github.com/Crazy-MT/tongfu-inn-3d/archive/refs/heads/main.zip)解压到同一目录，双击对应的 HTML 即可。
+三个站点内容相同，任选一个即可。每回约 39–43 MiB，首次打开需要一些时间。进入后点左下角「播放」。
 
-## 三支漫游短片
+[![第一回实机画面，邢捕头、佟湘玉和白展堂站在大堂里，左上角可切换回目和章节](docs/images/episode-1.jpg)](https://tongfu-inn-3d.netlify.app/)
 
-三支片子均为 32 秒，带中文字幕轨。片尾使用第一集对白「二十年快得很，弹指一挥间。」
+## 操作指南
+
+左上角的「第一回」「第二回」「第三回」用来换回，红色标记表示当前回目。旁边的下拉菜单可以直接跳到本回的任一章节。
+
+| 想做什么 | 页面操作 | 键盘快捷键 |
+| --- | --- | --- |
+| 播放或暂停 | 点左下角的播放按钮，拖动底部进度条快进或回看 | 空格键播放或暂停 |
+| 在客栈里走走 | 触屏左手移动，拖动画面环顾四周 | `W` `A` `S` `D` 移动 |
+| 换个角度看戏 | 点「换机位」，想跟上剧情时点「跟拍」 | `C` 换机位，`F` 回到跟拍 |
+| 隐藏界面 | 点右上角的眼睛图标，轻点画面恢复 | `H` |
+| 静音或恢复原声 | 点右下角的喇叭图标 | `M` |
+
+**单独看手办**　点「看手办」，从佟湘玉、白展堂、邢捕头、吕秀才、李大嘴和莫小贝中选一位。拖动或按左右方向键旋转，点「近看」或「背面」查看细节。点「回剧情」或按 `Esc` 返回。
+
+### 从哪一段开始看
+
+三回共 104 个章节。想先试试换机位，可以从这几段开始。
+
+| 回目 | 时长 | 章节数 | 在章节菜单中选择 |
+| --- | ---: | ---: | --- |
+| 第一回 | 43:40 | 33 | 01:39「开会」或 12:44「葵花点穴手」 |
+| 第二回 | 43:16 | 35 | 03:12「额头怎么这么烫」或 06:51「两斤瓜子八斤皮」 |
+| 第三回 | 43:16 | 36 | 02:41「快把沙包藏好」或 08:04「大小姐的排场」 |
+
+## 离线观看
+
+每回都是一个独立的 HTML 文件，已内嵌场景、人物、脚本和原声。可按回下载，无需安装依赖。
+
+[下载第一回](./走进同福客栈-第一回-完整版.html)　·　[下载第二回](./走进同福客栈-第二回-完整版.html)　·　[下载第三回](./走进同福客栈-第三回-完整版.html)
+
+1. 在 GitHub 文件页点击 **Download raw file** 保存文件。文件较大，GitHub 可能无法直接预览。
+2. 用支持 WebGL 的浏览器打开下载好的 HTML。只下载一回也能单独观看。
+3. 要在离线时切换回目，请将三个文件放在同一文件夹，并保留原文件名。
+
+## 制作手记
+
+<details>
+<summary>从街口到大堂 · 三支 32 秒漫游短片</summary>
+
+早期的漫游短片记录了从街上走进客栈的路线。三支短片均带中文字幕轨，片尾使用第一集对白「二十年快得很，弹指一挥间。」
 
 | 短片 | 画面与声音 |
 | --- | --- |
@@ -20,7 +61,10 @@
 | [茉莉花抒情版](videos/同福客栈·茉莉花抒情版.mp4) | 1920 × 1080，30 fps。沿用上一支的镜头和对白，将配乐换成《茉莉花》钢琴变奏。 |
 | [进门听茉莉花（Blender 版）](videos/同福客栈·进门听茉莉花（Blender版）.mp4) | 1280 × 720，24 fps。从 Blender 场景的临街门楼起步，下阶后在长桌旁停下，缓缓环顾大堂。沿用抒情版混音。 |
 
-## 制作提示词（整理版）
+</details>
+
+<details>
+<summary>场景搭建与运镜 · 四组制作提示词</summary>
 
 这些提示词把几轮对话里反复校正的方位合并在一起。室外的左右以「站在街上，面对客栈正门」为准，进门后的左右以行进方向为准。
 
@@ -44,7 +88,10 @@
 
 成片把最后一句落实为《茉莉花》的慢板钢琴变奏。Three.js 的两个版本使用同一条镜头；Blender 版沿用这段混音，重新拍了一遍进门路线。
 
-## 参考
+</details>
+
+<details>
+<summary>场景考据、素材出处与许可证</summary>
 
 场景方位参考了原剧画面、拍摄地照片和观众绘制的平面图。房间尺度和镜头外的连接按漫游需要估算。[央视网《武林外传》第一集](https://tv.cctv.com/2014/07/27/VIDE1406399770522952.shtml) · [拍摄地与大堂照片](https://www.sohu.com/a/274779219_100154148) · [同福客栈布局考据](https://www.bilibili.com/opus/646022266046382117)
 
@@ -53,3 +100,21 @@
 后院井边的洗衣用具参考第 7 集小郭洗衣的画面，磨台旁的木架和晾晒的玉米参考第 19、41 集。卧房的朝向沿用本项目的布局，院内距离按漫游尺度估算。[后院剧照与分集出处](https://github.com/Heart06/tongfu-inn/blob/4de43d98fd6938ce3df707b204daa4e7b2e53301/dist/data/courtyard-memories.json)
 
 [Three.js 许可证](./THREE-LICENSE.txt) · [部分材质来源：Poly Haven](https://polyhaven.com/textures)
+
+</details>
+
+<details>
+<summary>本地预览与三站部署</summary>
+
+在仓库根目录用 Node.js 生成静态站点，再用 Python 3 启动本地预览。
+
+```sh
+node build.cjs
+python3 -m http.server 8080 --bind 127.0.0.1 --directory public
+```
+
+打开 [本地首页](http://127.0.0.1:8080/)。[构建脚本](build.cjs) 将三回 HTML 中的离线链接改为站内相对路径，分别输出到 `public/`、`public/episode-2/` 和 `public/episode-3/`，保留原文件不变。
+
+部署配置见 [Netlify](netlify.toml)、[Vercel](vercel.json) 和 [GitHub Pages](.github/workflows/pages.yml)。
+
+</details>
