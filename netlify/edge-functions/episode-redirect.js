@@ -2,6 +2,7 @@
 const resumeAt = Date.parse("2027-01-01T09:00:00+08:00");
 
 export default function episodeRedirect(request) {
+  if (request.method !== "GET" && request.method !== "HEAD") return;
   if (Date.now() >= resumeAt) return;
 
   const { pathname, search } = new URL(request.url);
@@ -21,5 +22,4 @@ export const config = {
     "/episode-2", "/episode-2/", "/episode-2/index.html",
     "/episode-3", "/episode-3/", "/episode-3/index.html",
   ],
-  method: ["GET", "HEAD"],
 };
