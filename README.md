@@ -10,7 +10,7 @@
 | **第二回**<br>掌柜的慰问装病者　跑堂人收拾寻衅女 | [观看第二回](https://tongfu-inn-3d.netlify.app/episode-2/) | [观看第二回](https://tongfu-inn-3d.vercel.app/episode-2/) | [观看第二回](https://crazy-mt.github.io/tongfu-inn-3d/episode-2/) |
 | **第三回**<br>众伙计沦为小跟班　莫小贝建起八大派 | [观看第三回](https://tongfu-inn-3d.netlify.app/episode-3/) | [观看第三回](https://tongfu-inn-3d.vercel.app/episode-3/) | [观看第三回](https://crazy-mt.github.io/tongfu-inn-3d/episode-3/) |
 
-三个站点内容相同，任选一个即可。每回约 39–43 MiB，首次打开需要一些时间。进入后点左下角「播放」。
+三个站点内容相同，任选一个即可。每回约 43–45 MiB，首次打开需要一些时间。进入后点左下角「播放」。
 
 [![第一回实机画面，邢捕头、佟湘玉和白展堂站在大堂里，左上角可切换回目和章节](docs/images/episode-1.jpg)](https://tongfu-inn-3d.netlify.app/)
 
