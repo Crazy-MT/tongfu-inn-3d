@@ -18,13 +18,9 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Prepare the two standalone tours
-        run: |
-          mkdir -p site/blender
-          cp '同福客栈.html' site/index.html
-          cp '同福客栈·Blender离线漫游.html' site/blender/index.html
+      - run: node build.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: public
       - id: deploy
         uses: actions/deploy-pages@v4

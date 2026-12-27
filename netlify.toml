@@ -1,3 +1,4 @@
 [build]
-  # The build copies only standalone HTML pages. Include any new build inputs here.
-  ignore = 'test -n "$CACHED_COMMIT_REF" && test -n "$COMMIT_REF" && git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- ":(top,glob)*.html"'
+  command = "node build.cjs"
+  publish = "public"
+  ignore = 'test -n "$CACHED_COMMIT_REF" && test -n "$COMMIT_REF" && git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- ":(top,glob)走进同福客栈-*-完整版.html" build.cjs netlify.toml'

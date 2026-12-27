@@ -1,46 +1,14 @@
-# 同福客栈 ·《武林外传》3D 漫游
+# 走进同福客栈 ·《武林外传》互动手办篇
 
-**Netlify 在线漫游**　[进入同福客栈 · Three.js 轻量版](https://tongfu-inn-3d.netlify.app/)　｜　[进入同福客栈 · Blender 版](https://tongfu-inn-3d.netlify.app/blender/)
+点击下表进入任意一回。左上角可切换回目，旁边的章节菜单可跳到本回的不同场景。点击「看手办」可以旋转查看人物。
 
-**Vercel 在线漫游**　[进入同福客栈 · Three.js 轻量版](https://tongfu-inn-3d.vercel.app/)　｜　[进入同福客栈 · Blender 版](https://tongfu-inn-3d.vercel.app/blender/)
+| 回目 | Netlify | Vercel | GitHub Pages |
+| --- | --- | --- | --- |
+| 第一回 · 郭女侠怒砸同福店　佟掌柜妙点迷路人 | [第一回](https://tongfu-inn-3d.netlify.app/) | [第一回](https://tongfu-inn-3d.vercel.app/) | [第一回](https://crazy-mt.github.io/tongfu-inn-3d/) |
+| 第二回 · 掌柜的慰问装病者　跑堂人收拾寻衅女 | [第二回](https://tongfu-inn-3d.netlify.app/episode-2/) | [第二回](https://tongfu-inn-3d.vercel.app/episode-2/) | [第二回](https://crazy-mt.github.io/tongfu-inn-3d/episode-2/) |
+| 第三回 · 众伙计沦为小跟班　莫小贝建起八大派 | [第三回](https://tongfu-inn-3d.netlify.app/episode-3/) | [第三回](https://tongfu-inn-3d.vercel.app/episode-3/) | [第三回](https://crazy-mt.github.io/tongfu-inn-3d/episode-3/) |
 
-**GitHub Pages 备用入口**　[进入同福客栈 · Three.js 轻量版](https://crazy-mt.github.io/tongfu-inn-3d/)　｜　[进入同福客栈 · Blender 版](https://crazy-mt.github.io/tongfu-inn-3d/blender/)
-
-从七侠镇的街上跨进客栈，门槛后还要下两级石阶，才到大家吃饭的那张长桌。你可以走过去看看秀才的算盘，顺木楼梯去佟湘玉的房间，或穿过蓝布帘，到后院找大嘴。
-
-[Three.js 单文件](./同福客栈.html) · [Blender 单文件](./同福客栈·Blender离线漫游.html) · [整包下载 ZIP](https://github.com/Crazy-MT/tongfu-inn-3d/archive/refs/heads/main.zip) · [观看《茉莉花》抒情版](https://raw.githubusercontent.com/Crazy-MT/tongfu-inn-3d/main/videos/同福客栈·茉莉花抒情版.mp4)
-
-![Blender 场景渲染 · 从街上正对同福客栈的门楼](docs/images/facade.jpg)
-
-## 打开漫游
-
-下载 ZIP 并解压，或在所选 HTML 的 GitHub 文件页点击 **Download raw file**。双击 HTML，用支持 WebGL 的浏览器打开。两个版本都把运行所需的脚本、模型和贴图放进了单个文件，可以断网游览。
-
-| 文件 | 适合看什么 |
-| --- | --- |
-| [Three.js 版](./同福客栈.html) | 约 2.9 MiB。可自由行走，也可跟随 24 秒的进店导览，沿途切换昼夜。 |
-| [Blender 离线漫游版](./同福客栈·Blender离线漫游.html) | 约 33 MiB。将 Blender 场景的几何、材质和烘焙光照带入浏览器，可以近看木构、砖石与门帘。 |
-
-**第一次来**，在 Three.js 版点「进店导览」，跟着镜头从街上跨过门槛，绕过长桌，穿过蓝帘去后院。可以随时暂停，或直接拖动画面、开始行走来接管镜头。点右上角「入夜」看灯笼亮起，点「白昼」回到白天。
-
-**自由漫游**时，电脑用 WASD 或方向键行走，触屏用左侧摇杆，拖动画面转头。点左下角地名可切换观景位置。按 H 隐藏或恢复界面。
-
-**Three.js 版**默认开启舒适模式，关闭后按住 Shift 可快走。靠近并面向门或帘，按 E 或点画面上的开关按钮。手机上可点右上角的四角图标隐藏界面，轻点画面恢复。
-
-![Three.js 夜间实机画面 · 长桌上的茶点、楼梯和通往后院的蓝帘](docs/images/three-hall.jpg)
-
-## 从门前走一圈
-
-![Blender 场景渲染 · 从门槛看向大堂，右侧是临窗堂座](docs/images/steps.jpg)
-
-1. **进门。** 跨过门槛，往下走两级宽石阶。右边临窗的堂座又比大堂高两级，木栏朝堂内留了入口，两张桌子之间可以走人。
-2. **到长桌和账台。** 大门正对秀才的柜台。绕到长桌另一侧，转身面向关公供位，就能看到剧中熟悉的构图。长桌在眼前，折梯在左，通院的蓝帘略偏右。柜台端头与楼梯之间留着过道，大酒坛收在转角平台下。
-3. **上楼或去后院。** 楼梯中途拐弯，平台上可以回望大堂，也可以进佟湘玉的房间。回到一楼面对关公，左侧花帘通厨房，右侧蓝帘通后院。进院右手是粮棚和石磨。粮棚右侧有一道墙，墙右是条小巷。沿巷往深处走，小郭和小贝的房门在右手边，门墙与巷子平行。站在门槛上朝外看，正对着院子另一侧的大嘴和秀才房。
-4. **从街上找另一条路。** 站在街上面对正门，向左转就正对告示墙，走到墙前再右转进小巷。正门右侧的通道可以直接进后院。
-
-![Blender 场景渲染 · 长桌后方的折返木梯与账台](docs/images/hall.jpg)
-
-![Blender 场景渲染 · 后院粮棚与石磨](docs/images/yard.jpg)
+每回约 39–43 MiB，首次加载需要一点时间。离线观看可将[三回完整文件](https://github.com/Crazy-MT/tongfu-inn-3d/archive/refs/heads/main.zip)解压到同一目录，双击对应的 HTML 即可。
 
 ## 三支漫游短片
 
@@ -84,4 +52,4 @@
 
 后院井边的洗衣用具参考第 7 集小郭洗衣的画面，磨台旁的木架和晾晒的玉米参考第 19、41 集。卧房的朝向沿用本项目的布局，院内距离按漫游尺度估算。[后院剧照与分集出处](https://github.com/Heart06/tongfu-inn/blob/4de43d98fd6938ce3df707b204daa4e7b2e53301/dist/data/courtyard-memories.json)
 
-两个 HTML 均内嵌 Three.js r160。[Three.js 许可证](./THREE-LICENSE.txt) · [部分材质来源：Poly Haven](https://polyhaven.com/textures)
+[Three.js 许可证](./THREE-LICENSE.txt) · [部分材质来源：Poly Haven](https://polyhaven.com/textures)
